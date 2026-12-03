@@ -1,0 +1,2 @@
+Catalog: 200 live listings. Status counts: {('app', 'live'): 50, ('app', 'merged'): 3, ('site', 'live'): 150, ('site', 'merged'): 1}
+PASS: Required fields, exact app package URLs, trusted domains and bilingual notes

@@ -1,0 +1,270 @@
+{
+  "assam-sewa": {
+    "website": "https://sewasetu.assam.gov.in/",
+    "icon_url": "https://sewasetu.assam.gov.in/assets/site/sewasetu/assets/images/favicon.png",
+    "retrieved": "2026-11-15",
+    "sha256": "cd22172e7b014fcdec683d2cb5f08bb49293b4d55b807a5ba1c1b1a27c351b95"
+  },
+  "bihar-agriculture-dbt": {
+    "website": "https://dbtagriculture.bihar.gov.in/",
+    "icon_url": "https://dbtagriculture.bihar.gov.in/AgriImg/dbtlogo2.png",
+    "retrieved": "2026-11-17",
+    "sha256": "6e05e8c6283431467f9aee420112c98cbb9a55fb6dd0d2666cbd0c9ea1413e3a",
+    "processing": "White transparent official logo composited over a green background for contrast."
+  },
+  "bihar-rojgar-setu": {
+    "website": "https://detjob.bihar.gov.in/en/",
+    "icon_url": "https://detjob.bihar.gov.in/o/det-landing-theme/images/employmtlogo.png",
+    "retrieved": "2026-11-17",
+    "sha256": "276bd070c61075c7070a4fe351ec342820affc5c0699acca422a7fce52d488b1"
+  },
+  "bihar-rtps": {
+    "website": "https://serviceonline.bihar.gov.in/",
+    "icon_url": "https://serviceonline.bihar.gov.in/view-resources/image/serviceplus-logo.png",
+    "retrieved": "2026-11-15",
+    "sha256": "72bfe9e2c753f59353e7e6a90812e1e10220c37929309e174b26f15203ae16dc"
+  },
+  "cbse": {
+    "website": "https://www.cbse.gov.in/cbsenew/examination_circular.html",
+    "icon_url": "https://www.cbse.gov.in/cbsenew/images/cbse_logo.png",
+    "retrieved": "2026-11-15",
+    "sha256": "b625d346b9a777fc91ef6a573a21be93fff82ac1512958f6ea90a59379eaccaa"
+  },
+  "cg-sevasetu": {
+    "website": "https://sewasetu.cgstate.gov.in/",
+    "icon_url": "https://sewasetu.cgstate.gov.in/resources/homenewui/images/new-logo-hi.png",
+    "retrieved": "2026-11-15",
+    "sha256": "c0cb2ba5513f734a624709e65f471bac12c62b70a342d269a155d60514034a08"
+  },
+  "cowin": {
+    "website": "https://www.cowin.gov.in/",
+    "icon_url": "https://www.cowin.gov.in/assets/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "a7af87af83aaac1c91319896095cad51147cd822d41f120003de2099c510ce7b"
+  },
+  "cowin-verify": {
+    "website": "https://verify.cowin.gov.in/",
+    "icon_url": "https://verify.cowin.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "780db728f5e30733980c4fe0e43638ef0d72d58c22aa4bd561ec81a78c30806d"
+  },
+  "eci": {
+    "website": "https://www.eci.gov.in/",
+    "icon_url": "https://www.eci.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "2268d090bcc2dbc3e772637ba1eee1253c6d442aefb6112cacb6530d7071121d"
+  },
+  "eci-electoral-search": {
+    "website": "https://electoralsearch.eci.gov.in/",
+    "icon_url": "https://electoralsearch.eci.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "f60a9aab903ad5aac3bb4a6144a193297ab47d1fa3c811a1313f13dd8da8d748"
+  },
+  "eci-service-voters": {
+    "website": "https://www.eci.gov.in/service-voters",
+    "icon_url": "https://www.eci.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "2268d090bcc2dbc3e772637ba1eee1253c6d442aefb6112cacb6530d7071121d"
+  },
+  "eci-voters": {
+    "website": "https://voters.eci.gov.in/",
+    "icon_url": "https://voters.eci.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "f60a9aab903ad5aac3bb4a6144a193297ab47d1fa3c811a1313f13dd8da8d748"
+  },
+  "ecinet-web": {
+    "website": "https://ecinet.eci.gov.in/",
+    "icon_url": "https://ecinet.eci.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "f60a9aab903ad5aac3bb4a6144a193297ab47d1fa3c811a1313f13dd8da8d748"
+  },
+  "enam": {
+    "website": "https://enam.gov.in/web/",
+    "icon_url": "https://enam.gov.in//assest/images/new-theme/enam-logo.png",
+    "retrieved": "2026-11-18",
+    "sha256": "00d259f5b53bb8bd4bc18028409353ac5476b0a3404cf96db6397d9372a08677",
+    "processing": "Cropped the e-NAM symbol from the official wide logo for legibility at small sizes."
+  },
+  "gate2027": {
+    "website": "https://gate2027.iitm.ac.in/",
+    "icon_url": "https://gate2027.iitm.ac.in/static/img/G27_favicon.png",
+    "retrieved": "2026-11-15",
+    "sha256": "51655a208d7d3279c0787a2e397c2c02146be478386a0710311937cee9566a9e"
+  },
+  "gate2027-notices": {
+    "website": "https://gate2027.iitm.ac.in/notifications",
+    "icon_url": "https://gate2027.iitm.ac.in/static/img/G27_favicon.png",
+    "retrieved": "2026-11-15",
+    "sha256": "51655a208d7d3279c0787a2e397c2c02146be478386a0710311937cee9566a9e"
+  },
+  "ihmcl": {
+    "website": "https://ihmcl.co.in/faq/",
+    "icon_url": "https://ihmcl.co.in/wp-content/uploads/2020/08/cropped-IHMCL-Logo-32x32.jpeg",
+    "retrieved": "2026-11-15",
+    "sha256": "40e617ea62ef400c5a616d1903a8987dacc98d4f152e2c7facd9e14619809bd2"
+  },
+  "jeevan-pramaan": {
+    "website": "https://jeevanpramaan.gov.in/v2.0/",
+    "icon_url": "https://jeevanpramaan.gov.in/v2.0/newassets/images/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "2f59bcf8e08d9fbd563a9513b7d77741279501e63ecdae31add5ff7729ae0f0c"
+  },
+  "jeevan-pramaan-download": {
+    "website": "https://jeevanpramaan.gov.in/v2.0/apppackage/appdownload",
+    "icon_url": "https://jeevanpramaan.gov.in/v2.0/newassets/images/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "2f59bcf8e08d9fbd563a9513b7d77741279501e63ecdae31add5ff7729ae0f0c"
+  },
+  "jharkhand-jharsewa": {
+    "website": "https://jharsewa.jharkhand.gov.in/",
+    "icon_url": "https://jharsewa.jharkhand.gov.in/view-resources/image/serviceplus-logo.png",
+    "retrieved": "2026-11-15",
+    "sha256": "72bfe9e2c753f59353e7e6a90812e1e10220c37929309e174b26f15203ae16dc"
+  },
+  "jk-eunnat": {
+    "website": "https://eunnat.jk.gov.in/",
+    "icon_url": "https://eunnat.jk.gov.in/assets/img/android-icon-192x192.png",
+    "retrieved": "2026-11-15",
+    "sha256": "287311355e3293fa3594b63d46c29ac3ca9393b1b4c2e8c7ae34ebd92f0c8d3e"
+  },
+  "meghalaya-psc": {
+    "website": "https://mpsc.meghalaya.gov.in/",
+    "icon_url": "https://mpsc.meghalaya.gov.in/img/apple-touch-icon.png",
+    "retrieved": "2026-11-15",
+    "sha256": "6c5345e143d5a6c72b3abc2c0f9f88d58f26b4f921a59a1e9feac3e2e3a370fa"
+  },
+  "mp-edistrict": {
+    "website": "https://mpedistrict.gov.in/",
+    "icon_url": "https://mpedistrict.gov.in/images/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "7d57595e8fc5735b1ebb09f108d80c752d532a77d3d9aede4d337f3ef36c41f5"
+  },
+  "mygov-web": {
+    "website": "https://www.mygov.in/",
+    "icon_url": "https://www.mygov.in/themes/custom/mygov_radix/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "2593ce12ca82f0c0138147a9d9d4be1962f815677f1f99777d5cfec7b60e2e86"
+  },
+  "myscheme": {
+    "website": "https://www.myscheme.gov.in/",
+    "icon_url": "https://www.myscheme.gov.in/images/favico/android-icon-192x192.png",
+    "retrieved": "2026-11-15",
+    "sha256": "6f9717d4e530f63a608bdff1df5baac15c7b043a0d33d90c8bede168bfb0441a"
+  },
+  "ncs-gov-jobs": {
+    "website": "https://ncs.gov.in/devPortalList",
+    "icon_url": "https://ncs.gov.in/assets/icon/ncs.png",
+    "retrieved": "2026-11-15",
+    "sha256": "0439fa0857d767553a0728d0ab894303a90badd7443e078069d3eb247a29db78"
+  },
+  "ncs-web": {
+    "website": "https://ncs.gov.in/",
+    "icon_url": "https://ncs.gov.in/assets/icon/ncs.png",
+    "retrieved": "2026-11-15",
+    "sha256": "0439fa0857d767553a0728d0ab894303a90badd7443e078069d3eb247a29db78"
+  },
+  "nsp": {
+    "website": "https://scholarships.gov.in/Students",
+    "icon_url": "https://scholarships.gov.in/public/assets2425/img/nspimg-32x32.png",
+    "retrieved": "2026-11-15",
+    "sha256": "a82928f6e1a8eefecca7eb2e2ec56f55cc4d81f939d3fb569489f65c9cee6368"
+  },
+  "nsp-scholarships": {
+    "website": "https://scholarships.gov.in/All-Scholarships",
+    "icon_url": "https://scholarships.gov.in/public/assets2425/img/nspimg-32x32.png",
+    "retrieved": "2026-11-15",
+    "sha256": "a82928f6e1a8eefecca7eb2e2ec56f55cc4d81f939d3fb569489f65c9cee6368"
+  },
+  "nta": {
+    "website": "https://nta.ac.in/",
+    "icon_url": "https://nta.ac.in/img/NTA_logo.png",
+    "retrieved": "2026-11-16",
+    "sha256": "34628481b5364202f3243c60bfbbfd851166a906f476ad74a7680598f4a2570d",
+    "processing": "Cropped the agency mark from the official horizontal logo (pixels 12,10 to 74,74)."
+  },
+  "pmfby": {
+    "website": "https://pmfby.gov.in/",
+    "icon_url": "https://pmfby.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "0bb35444ec019a9333184298829e48e41688137b90d912080c00d23a8c440385"
+  },
+  "pmjdy": {
+    "website": "https://pmjdy.gov.in/scheme-detail.aspx",
+    "icon_url": "https://pmjdy.gov.in/mypics/pmjdylogo.png",
+    "retrieved": "2026-11-18",
+    "sha256": "78f4948559e18fce4ac102356d67d1c63bc52313b521f5fbca742a30e9855ed9"
+  },
+  "puducherry-edistrict": {
+    "website": "https://edistrict.py.gov.in/",
+    "icon_url": "https://edistrict.py.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "e8831e829ad5c49e59e02d0cf99d774c559a3282418f3cd43db0a546ce836913"
+  },
+  "raj-recruitment": {
+    "website": "https://recruitment.rajasthan.gov.in/",
+    "icon_url": "https://recruitment.rajasthan.gov.in/images/emb.png",
+    "retrieved": "2026-11-15",
+    "sha256": "f73e6bd08ee52a0cf37fffc6a76cbaba98bf57ee502e5f1367d198a033088613"
+  },
+  "rajasthan-emitra": {
+    "website": "https://emitra.rajasthan.gov.in/",
+    "icon_url": "https://emitra.rajasthan.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "7f5f191a34c1f0312d849c0576d4851088c34eeef6e3910d63377e9aa7885872"
+  },
+  "rajasthan-sampark": {
+    "website": "https://sampark.rajasthan.gov.in/",
+    "icon_url": "https://sampark.rajasthan.gov.in/favicon.png",
+    "retrieved": "2026-11-15",
+    "sha256": "78d589074760b6a722463730068ad38007d9174bdc89cac5b7680457c1892756"
+  },
+  "rajasthan-sso": {
+    "website": "https://sso.rajasthan.gov.in/",
+    "icon_url": "https://sso.rajasthan.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "b01bcf513c8cacaed608885bbb77b2a51b0ddfb91cecc303d09b9db296c72400"
+  },
+  "sbi-careers": {
+    "website": "https://sbi.bank.in/web/careers/Current-openings",
+    "icon_url": "https://sbi.bank.in/o/Career-Theme/images/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "70f8326e5f519959ab7311a3e794af580d119fe4d25b7ed87a23b02494f5fb1a"
+  },
+  "soil-health": {
+    "website": "https://soilhealth.dac.gov.in/",
+    "icon_url": "https://soilhealth.dac.gov.in/assets/shc-CRJdFe3H.png",
+    "retrieved": "2026-11-15",
+    "sha256": "3313594cf65be8b57574d46c74c731af0e0b282eca3b61f997169713e4b11954"
+  },
+  "tripura-edistrict": {
+    "website": "https://edistrict.tripura.gov.in/",
+    "icon_url": "https://edistrict.tripura.gov.in/view-resources/image/serviceplus-logo.png",
+    "retrieved": "2026-11-15",
+    "sha256": "72bfe9e2c753f59353e7e6a90812e1e10220c37929309e174b26f15203ae16dc"
+  },
+  "uidai": {
+    "website": "https://uidai.gov.in/",
+    "icon_url": "https://uidai.gov.in/favicon.ico",
+    "retrieved": "2026-11-15",
+    "sha256": "833a68a48a4b804f84651107fd32f63ab60f8b0486c837ef5fe7f8a56b8b81a3"
+  },
+  "delhi-metro-web": {
+    "website": "https://new.delhimetrorail.com/en",
+    "icon_url": "https://new.delhimetrorail.com/apple-icon-152x152.png",
+    "retrieved": "2026-11-18",
+    "sha256": "87857d5eac1a22888e8de04891d4d637e248bd0cf47c05664b6d946bd0ec551f"
+  },
+  "delhi-metro-map": {
+    "website": "https://new.delhimetrorail.com/en/network_map",
+    "icon_url": "https://new.delhimetrorail.com/apple-icon-152x152.png",
+    "retrieved": "2026-11-18",
+    "sha256": "87857d5eac1a22888e8de04891d4d637e248bd0cf47c05664b6d946bd0ec551f"
+  },
+  "chandigarh-eservices": {
+    "website": "https://chandigarhservices.chd.gov.in/",
+    "icon_url": "https://chandigarhservices.chd.gov.in/images/handlogo.png",
+    "retrieved": "2026-11-18",
+    "sha256": "afeb033a23c21680781d629853fc59353eb2f06a50e5ff00da0f7d99e095b263",
+    "processing": "Official transparent open-hand graphic centered on a dark background for contrast."
+  }
+}

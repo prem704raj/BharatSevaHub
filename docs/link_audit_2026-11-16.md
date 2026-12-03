@@ -1,0 +1,121 @@
+# BharatSeva Hub link review — 2026-11-16
+
+Read-only audit of the 220 bundled records on 16 November 2026, using 8 workers, a 6-second timeout and no retries. The catalogue was not changed. Of 216 active listings, 179 returned a reachable response and 37 require manual review; four historical records were skipped. Results are network-dependent and do not establish publisher identity or end-to-end functionality.
+
+Checked: **220** · Needs review: **37**
+
+Automated checks are not proof of service uptime. 403, timeouts and bot blocks are not treated as dead.
+
+- **Integrated Government Online Directory** (`igod`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://igod.gov.in/
+  - Verification source: https://igod.gov.in/
+- **Government State Directory** (`igod-states`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://igod.gov.in/sg/states
+  - Verification source: https://igod.gov.in/sg/states
+- **EPFO Member Portal** (`epfo-member`): `needs_manual_check` · HTTP `n/a` · TimeoutError: The read operation timed out
+  - URL: https://unifiedportal-mem.epfindia.gov.in/memberinterface/
+  - Verification source: https://unifiedportal-mem.epfindia.gov.in/memberinterface/
+- **PM-KISAN** (`pmkisan-web`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://pmkisan.gov.in/
+  - Verification source: https://pmkisan.gov.in/
+- **PM-KISAN Status** (`pmkisan-status`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://www.pmkisan.gov.in/beneficiarystatus_new.aspx
+  - Verification source: https://www.pmkisan.gov.in/beneficiarystatus_new.aspx
+- **PM-KISAN Beneficiary List** (`pmkisan-list`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://www.pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx
+  - Verification source: https://www.pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx
+- **PMFME Assistance** (`mofpi-pmfme`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://mofpi.gov.in/schemes/pmfme
+  - Verification source: https://mofpi.gov.in/schemes/pmfme
+- **UPSC Results** (`upsc-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://cms.upsc.gov.in/results/
+  - Verification source: https://cms.upsc.gov.in/results/
+- **IBPS Updates** (`ibps`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1082)>
+  - URL: https://www.ibps.in/index.php/crp-updates/
+  - Verification source: https://www.ibps.in/index.php/crp-updates/
+- **Railway Recruitment Board Chandigarh** (`rrb-chandigarh`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1082)>
+  - URL: https://www.rrbcdg.gov.in/
+  - Verification source: https://www.rrbcdg.gov.in/
+- **RRB Chandigarh Recruitment Notices** (`rrb-cen`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1082)>
+  - URL: https://www.rrbcdg.gov.in/employment-notices.php
+  - Verification source: https://www.rrbcdg.gov.in/employment-notices.php
+- **Government of India AppStore** (`india-mapps`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error timed out>
+  - URL: https://mapps.mgov.gov.in/
+  - Verification source: https://mapps.mgov.gov.in/
+- **Arunachal eServices** (`arunachal-eservices`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://eservice.arunachal.gov.in/
+  - Verification source: https://eservice.arunachal.gov.in/
+- **Chandigarh eServices** (`chandigarh-eservices`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://chandigarhservices.chd.gov.in/
+  - Verification source: https://chandigarhservices.chd.gov.in/
+- **Digital Gujarat** (`gujarat-digital`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'digitalgujarat.g
+  - URL: https://digitalgujarat.gov.in/
+  - Verification source: https://digitalgujarat.gov.in/
+- **Himachal HimSeva** (`himachal-himseva`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1082)>
+  - URL: https://himseva.hp.gov.in/
+  - Verification source: https://himachal.nic.in/
+- **MP Services** (`mp-services`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://services.mp.gov.in/
+  - Verification source: https://mp.gov.in/
+- **West Bengal eDistrict** (`wb-edistrict`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://edistrict.wb.gov.in/
+  - Verification source: https://edistrict.wb.gov.in/
+- **Puducherry Online Services** (`puducherry-services`): `needs_manual_check` · HTTP `n/a` · TimeoutError: The read operation timed out
+  - URL: https://py.gov.in/onlineservices
+  - Verification source: https://py.gov.in/onlineservices
+- **Chhattisgarh Government Portal** (`state-chhattisgarh`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://cgstate.gov.in/
+  - Verification source: https://cgstate.gov.in/
+- **Lakshadweep Government Portal** (`state-lakshadweep`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error timed out>
+  - URL: https://lakshadweep.gov.in/
+  - Verification source: https://lakshadweep.gov.in/
+- **Madhya Pradesh Government Portal** (`state-madhya-pradesh`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://mp.gov.in/
+  - Verification source: https://mp.gov.in/
+- **Nagaland Government Portal** (`state-nagaland`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>
+  - URL: https://nagaland.gov.in/
+  - Verification source: https://nagaland.gov.in/
+- **Puducherry Government Portal** (`state-puducherry`): `needs_manual_check` · HTTP `n/a` · TimeoutError: The read operation timed out
+  - URL: https://py.gov.in/
+  - Verification source: https://py.gov.in/
+- **Punjab Government Portal** (`state-punjab`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://punjab.gov.in/
+  - Verification source: https://punjab.gov.in/
+- **Uttarakhand Government Portal** (`state-uttarakhand`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://uk.gov.in/
+  - Verification source: https://uk.gov.in/
+- **Andhra Pradesh PSC Recruitment** (`appsc-home`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://portal-psc.ap.gov.in/
+  - Verification source: https://portal-psc.ap.gov.in/
+- **Andhra Pradesh PSC Results** (`appsc-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://portal-psc.ap.gov.in/HomePages/Results_New
+  - Verification source: https://portal-psc.ap.gov.in/HomePages/Results_New
+- **West Bengal PSC Recruitment** (`wbpsc-home`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://psc.wb.gov.in/
+  - Verification source: https://psc.wb.gov.in/
+- **West Bengal PSC Results** (`wbpsc-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1082)>
+  - URL: https://psc.wb.gov.in/results.jsp
+  - Verification source: https://psc.wb.gov.in/results.jsp
+- **CBSE Examination Results** (`cbse-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [Errno 11001] getaddrinfo failed>
+  - URL: https://results.cbse.nic.in/
+  - Verification source: https://results.cbse.nic.in/
+- **CBSE Result Archives** (`cbse-results-archive`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [Errno 11001] getaddrinfo failed>
+  - URL: https://results.cbse.nic.in/archive/
+  - Verification source: https://results.cbse.nic.in/archive/
+- **Tamil Nadu Board Results** (`tn-board-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error timed out>
+  - URL: https://tnresults.nic.in/
+  - Verification source: https://tnresults.nic.in/
+- **Karnataka School Examination Results** (`karnataka-board-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error timed out>
+  - URL: https://karresults.nic.in/
+  - Verification source: https://karresults.nic.in/
+- **Haryana Staff Selection Commission** (`hssc-jobs`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://www.hssc.gov.in/
+  - Verification source: https://www.hssc.gov.in/
+- **Haryana Staff Selection Results** (`hssc-results`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+  - URL: https://www.hssc.gov.in/result
+  - Verification source: https://www.hssc.gov.in/result
+- **CBSE Result e-Services** (`cbse-results-services`): `needs_manual_check` · HTTP `n/a` · URLError: <urlopen error [Errno 11001] getaddrinfo failed>
+  - URL: https://results.cbse.nic.in/e-services/
+  - Verification source: https://results.cbse.nic.in/e-services/
+
+Review each item manually before labeling it permanently dead or editing official URLs.

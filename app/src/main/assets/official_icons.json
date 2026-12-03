@@ -1,0 +1,254 @@
+{
+  "org.cris.aikyam": {
+    "entry_id": "railone",
+    "listing_url": "https://play.google.com/store/apps/details?id=org.cris.aikyam",
+    "retrieved": "2026-11-15",
+    "sha256": "1a47c5aa49fd4898857e6e945e413b349cbb593309a8b2bd26d406f3e8fdef52"
+  },
+  "cris.org.in.prs.ima": {
+    "entry_id": "irctc-rail-connect",
+    "listing_url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima",
+    "retrieved": "2026-11-15",
+    "sha256": "4728cfd2073b63baa091fbb223e85404f3767fbcbc7bf2aaedf472518fc287b1"
+  },
+  "cris.railmadad": {
+    "entry_id": "railmadad",
+    "listing_url": "https://play.google.com/store/apps/details?id=cris.railmadad",
+    "retrieved": "2026-11-15",
+    "sha256": "0686839472924bfcd2f590d862c607af97969e1b0b45c600ef198c4d3b2ddc72"
+  },
+  "org.digiyatra.org": {
+    "entry_id": "digiyatra",
+    "listing_url": "https://play.google.com/store/apps/details?id=org.digiyatra.org",
+    "retrieved": "2026-11-15",
+    "sha256": "527862a56b5f78b054ac99c2c89016772ec3d787d1b42fa6bce3801ce7765afa"
+  },
+  "com.sraoss.dmrc": {
+    "entry_id": "delhi-metro",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.sraoss.dmrc",
+    "retrieved": "2026-11-15",
+    "sha256": "1ea74a2079648c30b32de7f2723ef177adcade100ea5f812290e75e050c4207d"
+  },
+  "com.aum.nammametro": {
+    "entry_id": "namma-metro",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.aum.nammametro",
+    "retrieved": "2026-11-15",
+    "sha256": "23e89add789aa2c42610f9eda0f2a6bb09f3aeb8e066528e54eb86e7ac4bd25c"
+  },
+  "com.jaipurmetro": {
+    "entry_id": "jaipur-metro",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.jaipurmetro",
+    "retrieved": "2026-11-15",
+    "sha256": "b5f80a893e16c4c2152431b65fccba9fb6f31bb5b07e4e9a68cf375fa357714e"
+  },
+  "com.nic.mparivahan": {
+    "entry_id": "mparivahan",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.nic.mparivahan",
+    "retrieved": "2026-11-15",
+    "sha256": "86ef3af468deb751901f4f524aabfb8f8993affe7b420012d1181ba15ff39a8e"
+  },
+  "com.digilocker.android": {
+    "entry_id": "digilocker",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.digilocker.android",
+    "retrieved": "2026-11-15",
+    "sha256": "14a8cbcd622d4535ec6208e9fae5753dbf53c8c838b911c3376678134ec13d2c"
+  },
+  "in.gov.umang.negd.g2c": {
+    "entry_id": "umang",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.umang.negd.g2c",
+    "retrieved": "2026-11-15",
+    "sha256": "a21b15623860ea30bddc676f38b27fadd3494cce0428d63c6a2c8b595a5f280a"
+  },
+  "in.gov.uidai.pehchaan": {
+    "entry_id": "aadhaar-new",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan",
+    "retrieved": "2026-11-15",
+    "sha256": "b5df291e0bb595c05fe388cd2904d624eb5f51488286043043549df387b5bd15"
+  },
+  "in.org.npci.upiapp": {
+    "entry_id": "bhim",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.org.npci.upiapp",
+    "retrieved": "2026-11-15",
+    "sha256": "49b8030e45f9e2d4d282445ce36c732bbd949690bc4d9aee13fc0888f7d92bef"
+  },
+  "in.ndhm.phr": {
+    "entry_id": "abha",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.ndhm.phr",
+    "retrieved": "2026-11-15",
+    "sha256": "acca36e05a99659c77a1419651b313ad98e12d5e5f6a8ef0458194e260feae3a"
+  },
+  "com.beneficiaryapp": {
+    "entry_id": "ayushman",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.beneficiaryapp",
+    "retrieved": "2026-11-15",
+    "sha256": "f10eee80884bbedf0dd8a60afa94896e8fd1d641543b057b216962ed5508b84e"
+  },
+  "nic.goi.aarogyasetu": {
+    "entry_id": "aarogyasetu",
+    "listing_url": "https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu",
+    "retrieved": "2026-11-15",
+    "sha256": "7a6352962eb5a8084095fe0afe41e5e7bf5ac26e97594ed4b4c22c942cd837d4"
+  },
+  "ind.nic.eshram": {
+    "entry_id": "e-shram",
+    "listing_url": "https://play.google.com/store/apps/details?id=ind.nic.eshram",
+    "retrieved": "2026-11-15",
+    "sha256": "9f1a1624344e22a31ce0f6bf0ead476ac25f4593aacded248ce95d5f2d9910f5"
+  },
+  "com.nic.project.pmkisan": {
+    "entry_id": "pmkisan",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.nic.project.pmkisan",
+    "retrieved": "2026-11-15",
+    "sha256": "4ce4b274f92f3d519bcdcaf4d2acaeda4d46ec7db114d9715eccf484e0c435d0"
+  },
+  "com.nic.onenationonecard": {
+    "entry_id": "mera-ration",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.nic.onenationonecard",
+    "retrieved": "2026-11-15",
+    "sha256": "3cdfac9ac9b97bf9ce5653d24f5acbecc891a020874253fde2c427a7fd77bb36"
+  },
+  "com.cdotindia.capsachet": {
+    "entry_id": "sachet",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.cdotindia.capsachet",
+    "retrieved": "2026-11-15",
+    "sha256": "94b78aeb7577f5cd0b5fe54f4f79fde96f4ede2011b321321f5f4a6fee0a9bfe"
+  },
+  "com.lightening.app.damini": {
+    "entry_id": "damini",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.lightening.app.damini",
+    "retrieved": "2026-11-15",
+    "sha256": "3e7a1b4447b946e86b7ecffc76489b125aef11020053538935c6c65f232ec19f"
+  },
+  "com.meri_panchayat": {
+    "entry_id": "meri-panchayat",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.meri_panchayat",
+    "retrieved": "2026-11-15",
+    "sha256": "ea6d167a5cc38fb1fe8af0901a22248d66715f81a49467323062e77bea5168a7"
+  },
+  "com.nic.gramsamvaad": {
+    "entry_id": "gram-samvaad",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.nic.gramsamvaad",
+    "retrieved": "2026-11-15",
+    "sha256": "a0202dfd1070565136ad0f40cff0584d5ec7bf18ff17742d7d7042ceff73fcd8"
+  },
+  "in.gov.epathshala": {
+    "entry_id": "epathshala",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.epathshala",
+    "retrieved": "2026-11-15",
+    "sha256": "fdb00e50a1d47dec14ba94a2cc20d3e53368b7b2156b8032339968b1cba19b28"
+  },
+  "in.gov.swayam.app": {
+    "entry_id": "swayam",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+    "retrieved": "2026-11-15",
+    "sha256": "ab3e38097779186d189a666d64fffe9f1aab9f37d2b73daaa1bae9ce6807f81b"
+  },
+  "in.gov.diksha.app": {
+    "entry_id": "diksha",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.diksha.app",
+    "retrieved": "2026-11-15",
+    "sha256": "c83ca15cebc6fd0076193b2cfe80c52c660fd9dd33e94a938440b94c853d8f66"
+  },
+  "com.diksha.lms": {
+    "entry_id": "diksha-courses",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.diksha.lms",
+    "retrieved": "2026-11-15",
+    "sha256": "5ed81571c53cd60fde03f538a1cd1b9549e33f9ed2f4f9899503370055fcb483"
+  },
+  "com.gov.ncs": {
+    "entry_id": "ncs",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.gov.ncs",
+    "retrieved": "2026-11-15",
+    "sha256": "93a74556f72785643b7a5f3d0e3d587a83148fd4bce37c46e4610278ffdf9853"
+  },
+  "in.gov.ecourts.eCourtsServices": {
+    "entry_id": "ecourts",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.ecourts.eCourtsServices",
+    "retrieved": "2026-11-15",
+    "sha256": "049a98bf23cab63eaab4da1e875f2f2702dfb3bf0e51a96f1c4a7bec34012a05"
+  },
+  "trai.gov.in.dnd": {
+    "entry_id": "trai-dnd",
+    "listing_url": "https://play.google.com/store/apps/details?id=trai.gov.in.dnd",
+    "retrieved": "2026-11-15",
+    "sha256": "d3f1760e40397ffbf5e3a8c78089e860a430907a4ac6f30369af3ac2d62313bc"
+  },
+  "trai.gov.in.uniapp": {
+    "entry_id": "trai-apps",
+    "listing_url": "https://play.google.com/store/apps/details?id=trai.gov.in.uniapp",
+    "retrieved": "2026-11-15",
+    "sha256": "b96705fd2735e7587da25dce9c9f9fc7725159dbceb5fa429c0ec1c82e7f12d4"
+  },
+  "com.dot.app.sancharsaathi": {
+    "entry_id": "sanchar-saathi",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.dot.app.sancharsaathi",
+    "retrieved": "2026-11-15",
+    "sha256": "3b0bf313dde9dd67bb60292dc8940765149bb84029d53f3d959f0d45b6f0ccb9"
+  },
+  "com.irctc.fot": {
+    "entry_id": "irctc-food-on-track",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.irctc.fot",
+    "retrieved": "2026-11-15",
+    "sha256": "e2642b6bc3727c8db6c4b7d78c2a9c2b7e01380f255558d2eae83d003388ff55"
+  },
+  "com.irctc.menuonrails": {
+    "entry_id": "irctc-menu",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.irctc.menuonrails",
+    "retrieved": "2026-11-15",
+    "sha256": "280362f83a0eef4ae26c6a48851137af6b15e1b2c118ecdcfe69060a56b18038"
+  },
+  "com.mobile.dost.jk": {
+    "entry_id": "mobile-dost",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.mobile.dost.jk",
+    "retrieved": "2026-11-15",
+    "sha256": "4748b6df50b3f2ac7448c38857e83e578e719aa481937db96e3aee3a2a65cfac"
+  },
+  "trai.gov.in.myspeed": {
+    "entry_id": "trai-myspeed",
+    "listing_url": "https://play.google.com/store/apps/details?id=trai.gov.in.myspeed",
+    "retrieved": "2026-11-15",
+    "sha256": "9fb7e412ac0b8090bc67eb96ef18e346e803d78b3869992c387a5a225de4ad57"
+  },
+  "in.gov.pmbjp": {
+    "entry_id": "jan-aushadhi",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.pmbjp",
+    "retrieved": "2026-11-15",
+    "sha256": "070805aec910ad13afe57a299f500ad35cc93654bef3d5adecf1086fefe4d70a"
+  },
+  "com.geostat.sugamyabharatMOH": {
+    "entry_id": "sugamya-bharat",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.geostat.sugamyabharatMOH",
+    "retrieved": "2026-11-15",
+    "sha256": "c2e1f8cc8982a6790a15bdbe02bea264afda92e4f5e16f79f6830f56bc8fe02a"
+  },
+  "gov.kerala.kite.results": {
+    "entry_id": "saphalam-kite",
+    "listing_url": "https://play.google.com/store/apps/details?id=gov.kerala.kite.results",
+    "retrieved": "2026-11-15",
+    "sha256": "e966cf9cbc798be9bbc168abd1e5d8e0367484b964f55d99e2f9f69cdf7313fc"
+  },
+  "com.apsrtc.online": {
+    "entry_id": "apsrtc",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.apsrtc.online",
+    "retrieved": "2026-11-15",
+    "sha256": "95633723e8924f091af3751cf3472d31845ae4a6277c6ddec969fb92b7560e44"
+  },
+  "com.gsrtc.mobileweb": {
+    "entry_id": "gsrtc",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.gsrtc.mobileweb",
+    "retrieved": "2026-11-15",
+    "sha256": "238ffe29c11291ff081045b4220dd385c0f9b09a9bbe0c8e26f792c9a4656768"
+  },
+  "com.scsoft.upsrtcmobileapp": {
+    "entry_id": "up-raahi",
+    "listing_url": "https://play.google.com/store/apps/details?id=com.scsoft.upsrtcmobileapp",
+    "retrieved": "2026-11-15",
+    "sha256": "7e98265b3e1d60447b6975338552f5a7b00c0ac586e5a8417596e77701ec49b7"
+  },
+  "in.gov.eci.app": {
+    "entry_id": "ecinet",
+    "listing_url": "https://play.google.com/store/apps/details?id=in.gov.eci.app",
+    "retrieved": "2026-11-15",
+    "sha256": "4dafde408bc5e43e2118cdb66eb69c4a4272a3fa3f714b52d02b17385e5c5d29"
+  }
+}

@@ -1,0 +1,14 @@
+test_403_is_not_dead (test_check_links.LinkCheckerTests.test_403_is_not_dead) ... ok
+test_404_is_unverified (test_check_links.LinkCheckerTests.test_404_is_unverified) ... ok
+test_404_removes_from_active (test_check_links.LinkCheckerTests.test_404_removes_from_active) ... ok
+test_app_listing_confirmed (test_check_links.LinkCheckerTests.test_app_listing_confirmed) ... ok
+test_merged_retains_status (test_check_links.LinkCheckerTests.test_merged_retains_status) ... ok
+test_play_without_package_not_claimed_verified (test_check_links.LinkCheckerTests.test_play_without_package_not_claimed_verified) ... ok
+test_preserve_verified_date_on_403 (test_check_links.LinkCheckerTests.test_preserve_verified_date_on_403) ... ok
+test_redirect_guard (test_check_links.LinkCheckerTests.test_redirect_guard) ... ok
+test_timeout_is_manual (test_check_links.LinkCheckerTests.test_timeout_is_manual) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

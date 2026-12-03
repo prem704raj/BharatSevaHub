@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFCF6" android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+    <!-- Original abstract orange + green service ribbon, never a government insignia. -->
+    <path android:fillColor="#FF971F"
+        android:pathData="M14,62 L14,47 C14,24 31,16 51,16 L93,16 C93,38 79,47 57,47 C33,46 21,49 14,62 Z"/>
+    <path android:fillColor="#087A45"
+        android:pathData="M14,84 C14,64 27,55 51,55 C73,55 87,48 93,37 L93,58 C93,81 78,92 54,92 L14,92 Z"/>
+</vector>

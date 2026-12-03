@@ -1,0 +1,4962 @@
+{
+  "schema_version": 1,
+  "catalog_name": "BharatSeva Hub",
+  "verified_on": "2026-11-12",
+  "disclaimer": "Unofficial directory. Not affiliated with any government body. We only link to official apps and sites.",
+  "status_policy": {
+    "live": "Official primary page or Play package listing surfaced in live web research, not end-to-end functionality-tested.",
+    "merged": "Historic listing or portal retained only as a replacement notice; exclude from active list.",
+    "unverified": "Exclude from active lists until official source and government ownership or control are confirmed.",
+    "dead": "Confirmed unavailable/closed; do not display in app main list."
+  },
+  "important_limitations": [
+    "No automated HTTP batch probe was executed in Phase 0; some government sites block clients.",
+    "Last verified is the research date, not a guarantee of ongoing availability.",
+    "Destination languages have not been individually audited: [] means unknown.",
+    "State job/results coverage is incomplete; see review_queue.",
+    "All reviewed items are from public live web search results or linked official government pages; no Play transaction, login, OTP, railway/metro booking or production API tested."
+  ],
+  "entries": [
+    {
+      "id": "railone",
+      "name": "RailOne",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Centre for Railway Information Systems (CRIS)",
+      "package_id": "org.cris.aikyam",
+      "url": "https://play.google.com/store/apps/details?id=org.cris.aikyam",
+      "languages": [],
+      "why_helpful": {
+        "en": "Book tickets and find railway enquiries in one railway app.",
+        "hi": "रेल टिकट बुक करें और ट्रेन की जानकारी एक जगह देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=org.cris.aikyam"
+    },
+    {
+      "id": "irctc-rail-connect",
+      "name": "IRCTC Rail Connect",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Indian Railway Catering and Tourism Corporation (IRCTC)",
+      "package_id": "cris.org.in.prs.ima",
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima",
+      "languages": [],
+      "why_helpful": {
+        "en": "Book Indian Railways reserved tickets through IRCTC.",
+        "hi": "आईआरसीटीसी से आरक्षित रेल टिकट बुक करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima"
+    },
+    {
+      "id": "uts",
+      "name": "UTS on Mobile",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Centre for Railway Information Systems (CRIS)",
+      "package_id": "com.cris.utsmobile",
+      "url": "https://play.google.com/store/apps/details?id=com.cris.utsmobile",
+      "languages": [],
+      "why_helpful": {
+        "en": "Former unreserved ticket app; use RailOne now.",
+        "hi": "अनारक्षित टिकट का पुराना ऐप; अब RailOne उपयोग करें।"
+      },
+      "status": "merged",
+      "replaced_by": "railone",
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.cris.utsmobile",
+      "verification_note": "Official Play description states discontinued effective 2026-03-01; listing may still exist."
+    },
+    {
+      "id": "ntes",
+      "name": "NTES",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Centre for Railway Information Systems (CRIS)",
+      "package_id": "cris.icms.ntes",
+      "url": "https://play.google.com/store/apps/details?id=cris.icms.ntes",
+      "languages": [],
+      "why_helpful": {
+        "en": "See live train running status and schedules; RailOne also offers enquiries.",
+        "hi": "ट्रेन की स्थिति और समय-सारणी देखें; RailOne में भी जानकारी है।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=cris.icms.ntes"
+    },
+    {
+      "id": "railmadad",
+      "name": "RailMadad",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Centre for Railway Information Systems (CRIS)",
+      "package_id": "cris.railmadad",
+      "url": "https://play.google.com/store/apps/details?id=cris.railmadad",
+      "languages": [],
+      "why_helpful": {
+        "en": "Submit railway complaints; RailOne also provides grievance access.",
+        "hi": "रेलवे शिकायत दर्ज करें; RailOne में भी यह सुविधा है।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=cris.railmadad"
+    },
+    {
+      "id": "digiyatra",
+      "name": "Digi Yatra",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Digi Yatra Foundation",
+      "package_id": "org.digiyatra.org",
+      "url": "https://play.google.com/store/apps/details?id=org.digiyatra.org",
+      "languages": [],
+      "why_helpful": {
+        "en": "Use supported airport digital travel services.",
+        "hi": "समर्थित हवाई अड्डों पर डिजिटल यात्रा सुविधा लें।"
+      },
+      "status": "unverified",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://play.google.com/store/apps/details?id=org.digiyatra.org",
+      "review_note": "Publisher is a government-backed joint venture, not established as a central government body.",
+      "review_source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2002546&lang=2&reg=3"
+    },
+    {
+      "id": "delhi-metro",
+      "name": "Delhi Metro Sarthi",
+      "type": "app",
+      "category": "travel",
+      "state": "Delhi",
+      "official_owner": "Delhi Metro Rail Corporation",
+      "package_id": "com.sraoss.dmrc",
+      "url": "https://play.google.com/store/apps/details?id=com.sraoss.dmrc",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Delhi Metro routes, fares and station details.",
+        "hi": "दिल्ली मेट्रो के मार्ग, किराये और स्टेशन देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sraoss.dmrc"
+    },
+    {
+      "id": "namma-metro",
+      "name": "Namma Metro - BMRCL",
+      "type": "app",
+      "category": "travel",
+      "state": "Karnataka",
+      "official_owner": "Bangalore Metro Rail Corporation Limited",
+      "package_id": "com.aum.nammametro",
+      "url": "https://play.google.com/store/apps/details?id=com.aum.nammametro",
+      "languages": [],
+      "why_helpful": {
+        "en": "Get Bengaluru Metro smart-card service information.",
+        "hi": "बेंगलुरु मेट्रो स्मार्ट कार्ड की जानकारी पाएँ।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.aum.nammametro"
+    },
+    {
+      "id": "jaipur-metro",
+      "name": "Jaipur Metro",
+      "type": "app",
+      "category": "travel",
+      "state": "Rajasthan",
+      "official_owner": "Jaipur Metro Rail Corporation Limited",
+      "package_id": "com.jaipurmetro",
+      "url": "https://play.google.com/store/apps/details?id=com.jaipurmetro",
+      "languages": [],
+      "why_helpful": {
+        "en": "Purchase official Jaipur Metro QR tickets.",
+        "hi": "जयपुर मेट्रो के आधिकारिक QR टिकट खरीदें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.jaipurmetro"
+    },
+    {
+      "id": "ksrtc-karnataka",
+      "name": "KSRTC AWATAR v2.0",
+      "type": "app",
+      "category": "travel",
+      "state": "Karnataka",
+      "official_owner": "Karnataka State Road Transport Corporation",
+      "package_id": "com.ksrtc.awatar.new",
+      "url": "https://play.google.com/store/apps/details?id=com.ksrtc.awatar.new",
+      "languages": [],
+      "why_helpful": {
+        "en": "Book Karnataka state bus tickets and check PNRs.",
+        "hi": "कर्नाटक रोडवेज टिकट बुक करें और पीएनआर देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.ksrtc.awatar.new"
+    },
+    {
+      "id": "ksrtc-kerala",
+      "name": "Ente KSRTC",
+      "type": "app",
+      "category": "travel",
+      "state": "Kerala",
+      "official_owner": "Kerala State Road Transport Corporation",
+      "package_id": "com.keralasrtc.app",
+      "url": "https://play.google.com/store/apps/details?id=com.keralasrtc.app",
+      "languages": [],
+      "why_helpful": {
+        "en": "Book Kerala state bus tickets.",
+        "hi": "केरल राज्य बस के टिकट बुक करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.keralasrtc.app",
+      "verification_note": "Play listing is available, but its last displayed update is from 2022; transaction testing not performed."
+    },
+    {
+      "id": "apsrtc",
+      "name": "APSRTC",
+      "type": "app",
+      "category": "travel",
+      "state": "Andhra Pradesh",
+      "official_owner": "Andhra Pradesh State Road Transport Corporation",
+      "package_id": "com.apsrtc.online",
+      "url": "https://play.google.com/store/apps/details?id=com.apsrtc.online",
+      "languages": [],
+      "why_helpful": {
+        "en": "Book and track Andhra Pradesh state buses.",
+        "hi": "आंध्र प्रदेश बस बुक करें और स्थिति देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.apsrtc.online"
+    },
+    {
+      "id": "gsrtc",
+      "name": "GSRTC",
+      "type": "app",
+      "category": "travel",
+      "state": "Gujarat",
+      "official_owner": "Gujarat State Road Transport Corporation",
+      "package_id": "com.gsrtc.mobileweb",
+      "url": "https://play.google.com/store/apps/details?id=com.gsrtc.mobileweb",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Gujarat bus routes, timings and fares.",
+        "hi": "गुजरात बस के मार्ग, समय और किराये देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.gsrtc.mobileweb"
+    },
+    {
+      "id": "tgsrtc",
+      "name": "TGSRTC Official Online Booking",
+      "type": "app",
+      "category": "travel",
+      "state": "Telangana",
+      "official_owner": "Telangana State Road Transport Corporation",
+      "package_id": "com.app.tsrtc",
+      "url": "https://play.google.com/store/apps/details?id=com.app.tsrtc",
+      "languages": [],
+      "why_helpful": {
+        "en": "Book official Telangana RTC bus tickets.",
+        "hi": "तेलंगाना RTC के आधिकारिक बस टिकट बुक करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.app.tsrtc"
+    },
+    {
+      "id": "up-raahi",
+      "name": "UP-RAAHI",
+      "type": "app",
+      "category": "travel",
+      "state": "Uttar Pradesh",
+      "official_owner": "Uttar Pradesh State Road Transport Corporation",
+      "package_id": "com.scsoft.upsrtcmobileapp",
+      "url": "https://play.google.com/store/apps/details?id=com.scsoft.upsrtcmobileapp",
+      "languages": [],
+      "why_helpful": {
+        "en": "Reserve Uttar Pradesh state bus tickets.",
+        "hi": "उत्तर प्रदेश रोडवेज के टिकट आरक्षित करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.scsoft.upsrtcmobileapp"
+    },
+    {
+      "id": "mparivahan",
+      "name": "NextGen mParivahan",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "National Informatics Centre / Ministry of Road Transport & Highways",
+      "package_id": "com.nic.mparivahan",
+      "url": "https://play.google.com/store/apps/details?id=com.nic.mparivahan",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access digital vehicle and driving-licence services.",
+        "hi": "वाहन और ड्राइविंग लाइसेंस की डिजिटल सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nic.mparivahan"
+    },
+    {
+      "id": "digilocker",
+      "name": "DigiLocker",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "National e-Governance Division (NeGD)",
+      "package_id": "com.digilocker.android",
+      "url": "https://play.google.com/store/apps/details?id=com.digilocker.android",
+      "languages": [],
+      "why_helpful": {
+        "en": "Get government-issued digital documents.",
+        "hi": "सरकार द्वारा जारी डिजिटल दस्तावेज़ प्राप्त करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.digilocker.android"
+    },
+    {
+      "id": "umang",
+      "name": "UMANG",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NeGD",
+      "package_id": "in.gov.umang.negd.g2c",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.umang.negd.g2c",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access many central and state government services in one app.",
+        "hi": "केंद्र और राज्य की कई सरकारी सेवाएँ एक ऐप में देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.umang.negd.g2c"
+    },
+    {
+      "id": "aadhaar-new",
+      "name": "Aadhaar",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Unique Identification Authority of India (UIDAI)",
+      "package_id": "in.gov.uidai.pehchaan",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan",
+      "languages": [],
+      "why_helpful": {
+        "en": "Use UIDAI Aadhaar digital identity services.",
+        "hi": "यूआईडीएआई आधार की डिजिटल पहचान सेवाएँ लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan"
+    },
+    {
+      "id": "passport-seva",
+      "name": "Passport Seva",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of External Affairs",
+      "package_id": "gov.mea.pspv2",
+      "url": "https://play.google.com/store/apps/details?id=gov.mea.pspv2",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find passport application and appointment services.",
+        "hi": "पासपोर्ट आवेदन और अपॉइंटमेंट की सेवा देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=gov.mea.pspv2"
+    },
+    {
+      "id": "ecinet",
+      "name": "ECINET",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": "in.gov.eci.app",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.eci.app",
+      "languages": [],
+      "why_helpful": {
+        "en": "Use the Election Commission unified voter-services app.",
+        "hi": "चुनाव आयोग की एकीकृत मतदाता सेवाएँ उपयोग करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.eci.app"
+    },
+    {
+      "id": "voter-helpline",
+      "name": "Voter Helpline",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": "com.eci.citizen",
+      "url": "https://play.google.com/store/apps/details?id=com.eci.citizen",
+      "languages": [],
+      "why_helpful": {
+        "en": "Legacy voter app; use ECINET as the preferred app.",
+        "hi": "पुराना मतदाता ऐप; अब ECINET को प्राथमिकता दें।"
+      },
+      "status": "merged",
+      "replaced_by": "ecinet",
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.eci.citizen",
+      "verification_note": "Legacy Play listing remains but ECI has consolidated services in ECINET."
+    },
+    {
+      "id": "eci-kyc",
+      "name": "KYC-ECI",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": "com.eci.ksa",
+      "url": "https://play.google.com/store/apps/details?id=com.eci.ksa",
+      "languages": [],
+      "why_helpful": {
+        "en": "Legacy candidate information app; prefer ECINET.",
+        "hi": "उम्मीदवार जानकारी का पुराना ऐप; ECINET खोलें।"
+      },
+      "status": "merged",
+      "replaced_by": "ecinet",
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.eci.ksa",
+      "verification_note": "ECI consolidated older election apps into ECINET."
+    },
+    {
+      "id": "bhim",
+      "name": "BHIM",
+      "type": "app",
+      "category": "money",
+      "state": "central",
+      "official_owner": "National Payments Corporation of India (NPCI)",
+      "package_id": "in.org.npci.upiapp",
+      "url": "https://play.google.com/store/apps/details?id=in.org.npci.upiapp",
+      "languages": [],
+      "why_helpful": {
+        "en": "Pay using the official BHIM UPI app.",
+        "hi": "आधिकारिक BHIM UPI ऐप से भुगतान करें।"
+      },
+      "status": "unverified",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://play.google.com/store/apps/details?id=in.org.npci.upiapp",
+      "review_note": "Publisher is a bank-promoted payments company; government ownership or control is not established.",
+      "review_source": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=20315"
+    },
+    {
+      "id": "abha",
+      "name": "ABHA",
+      "type": "app",
+      "category": "health",
+      "state": "central",
+      "official_owner": "National Health Authority",
+      "package_id": "in.ndhm.phr",
+      "url": "https://play.google.com/store/apps/details?id=in.ndhm.phr",
+      "languages": [],
+      "why_helpful": {
+        "en": "Manage your Ayushman Bharat Health Account.",
+        "hi": "आयुष्मान भारत हेल्थ अकाउंट प्रबंधित करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.ndhm.phr"
+    },
+    {
+      "id": "ayushman",
+      "name": "Ayushman App",
+      "type": "app",
+      "category": "health",
+      "state": "central",
+      "official_owner": "National Health Authority",
+      "package_id": "com.beneficiaryapp",
+      "url": "https://play.google.com/store/apps/details?id=com.beneficiaryapp",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check eligible Ayushman Bharat beneficiary services.",
+        "hi": "आयुष्मान भारत लाभार्थी की सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.beneficiaryapp"
+    },
+    {
+      "id": "aarogyasetu",
+      "name": "Aarogya Setu",
+      "type": "app",
+      "category": "health",
+      "state": "central",
+      "official_owner": "Government of India / National Health Authority",
+      "package_id": "nic.goi.aarogyasetu",
+      "url": "https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access the official health-services platform.",
+        "hi": "आधिकारिक स्वास्थ्य सेवाओं का मंच खोलें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu"
+    },
+    {
+      "id": "e-shram",
+      "name": "eShram",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Ministry of Labour & Employment / NIC",
+      "package_id": "ind.nic.eshram",
+      "url": "https://play.google.com/store/apps/details?id=ind.nic.eshram",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find services linked to unorganised-worker registration.",
+        "hi": "असंगठित कामगार पंजीकरण की सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=ind.nic.eshram"
+    },
+    {
+      "id": "pmkisan",
+      "name": "PMKISAN GoI",
+      "type": "app",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture & Farmers Welfare / NIC",
+      "package_id": "com.nic.project.pmkisan",
+      "url": "https://play.google.com/store/apps/details?id=com.nic.project.pmkisan",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check PM-KISAN farmer scheme information.",
+        "hi": "पीएम-किसान योजना की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nic.project.pmkisan"
+    },
+    {
+      "id": "mera-ration",
+      "name": "Mera Ration",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Department of Food & Public Distribution / NIC",
+      "package_id": "com.nic.onenationonecard",
+      "url": "https://play.google.com/store/apps/details?id=com.nic.onenationonecard",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find ration-card portability information.",
+        "hi": "राशन कार्ड पोर्टेबिलिटी की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nic.onenationonecard"
+    },
+    {
+      "id": "meghdoot",
+      "name": "Meghdoot",
+      "type": "app",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "India Meteorological Department",
+      "package_id": "com.aas.meghdoot",
+      "url": "https://play.google.com/store/apps/details?id=com.aas.meghdoot",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read agrometeorological weather advisories for farmers.",
+        "hi": "किसानों के लिए कृषि मौसम सलाह देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.aas.meghdoot"
+    },
+    {
+      "id": "mausam",
+      "name": "MAUSAM",
+      "type": "app",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "India Meteorological Department",
+      "package_id": "com.imd.masuam",
+      "url": "https://play.google.com/store/apps/details?id=com.imd.masuam",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check official weather forecasts and alerts.",
+        "hi": "आधिकारिक मौसम पूर्वानुमान और चेतावनी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.imd.masuam"
+    },
+    {
+      "id": "sachet",
+      "name": "SACHET",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "C-DOT / National Disaster Management Authority",
+      "package_id": "com.cdotindia.capsachet",
+      "url": "https://play.google.com/store/apps/details?id=com.cdotindia.capsachet",
+      "languages": [],
+      "why_helpful": {
+        "en": "Receive official disaster warning information.",
+        "hi": "आधिकारिक आपदा चेतावनी की जानकारी पाएँ।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.cdotindia.capsachet"
+    },
+    {
+      "id": "damini",
+      "name": "Damini",
+      "type": "app",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Indian Institute of Tropical Meteorology (IITM)",
+      "package_id": "com.lightening.app.damini",
+      "url": "https://play.google.com/store/apps/details?id=com.lightening.app.damini",
+      "languages": [],
+      "why_helpful": {
+        "en": "See lightning-related alerts for safety.",
+        "hi": "बिजली गिरने की चेतावनी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.lightening.app.damini"
+    },
+    {
+      "id": "meri-panchayat",
+      "name": "Meri Panchayat",
+      "type": "app",
+      "category": "state_services",
+      "state": "central",
+      "official_owner": "Ministry of Panchayati Raj",
+      "package_id": "com.meri_panchayat",
+      "url": "https://play.google.com/store/apps/details?id=com.meri_panchayat",
+      "languages": [],
+      "why_helpful": {
+        "en": "Explore information about local panchayats.",
+        "hi": "अपनी ग्राम पंचायत की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.meri_panchayat"
+    },
+    {
+      "id": "gram-samvaad",
+      "name": "Gram Samvaad",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Ministry of Rural Development / NIC",
+      "package_id": "com.nic.gramsamvaad",
+      "url": "https://play.google.com/store/apps/details?id=com.nic.gramsamvaad",
+      "languages": [],
+      "why_helpful": {
+        "en": "Learn about rural development programmes.",
+        "hi": "ग्रामीण विकास योजनाओं की जानकारी लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nic.gramsamvaad"
+    },
+    {
+      "id": "mygov",
+      "name": "MyGov",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "MyGov India / Ministry of Electronics and IT",
+      "package_id": "in.mygov.mobile",
+      "url": "https://play.google.com/store/apps/details?id=in.mygov.mobile",
+      "languages": [],
+      "why_helpful": {
+        "en": "Join government consultations and public initiatives.",
+        "hi": "सरकारी जनभागीदारी कार्यक्रमों में जुड़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.mygov.mobile"
+    },
+    {
+      "id": "epathshala",
+      "name": "ePathshala",
+      "type": "app",
+      "category": "education",
+      "state": "central",
+      "official_owner": "NCERT",
+      "package_id": "in.gov.epathshala",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.epathshala",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read NCERT e-books and educational resources.",
+        "hi": "एनसीईआरटी ई-पुस्तकें और पढ़ाई सामग्री देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.epathshala"
+    },
+    {
+      "id": "swayam",
+      "name": "SWAYAM",
+      "type": "app",
+      "category": "education",
+      "state": "central",
+      "official_owner": "Ministry of Education / NPTEL",
+      "package_id": "in.gov.swayam.app",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access government-supported online courses.",
+        "hi": "सरकार समर्थित ऑनलाइन पाठ्यक्रम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.swayam.app"
+    },
+    {
+      "id": "diksha",
+      "name": "DIKSHA - for School Education",
+      "type": "app",
+      "category": "education",
+      "state": "central",
+      "official_owner": "NCERT / Ministry of Education",
+      "package_id": "in.gov.diksha.app",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.diksha.app",
+      "languages": [],
+      "why_helpful": {
+        "en": "Get school curriculum learning materials and courses.",
+        "hi": "स्कूली पाठ्यक्रम की सामग्री और कोर्स देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.diksha.app"
+    },
+    {
+      "id": "diksha-courses",
+      "name": "DIKSHA Courses",
+      "type": "app",
+      "category": "education",
+      "state": "central",
+      "official_owner": "NCERT",
+      "package_id": "com.diksha.lms",
+      "url": "https://play.google.com/store/apps/details?id=com.diksha.lms",
+      "languages": [],
+      "why_helpful": {
+        "en": "Browse DIKSHA learning and teacher-training courses.",
+        "hi": "दीक्षा पढ़ाई और शिक्षक प्रशिक्षण कोर्स देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.diksha.lms"
+    },
+    {
+      "id": "ncs",
+      "name": "National Career Service (NCS)",
+      "type": "app",
+      "category": "jobs",
+      "state": "central",
+      "official_owner": "Ministry of Labour & Employment",
+      "package_id": "com.gov.ncs",
+      "url": "https://play.google.com/store/apps/details?id=com.gov.ncs",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find jobs and career services on the official platform.",
+        "hi": "आधिकारिक मंच पर नौकरियाँ और करियर सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.gov.ncs",
+      "verification_note": "Official NCS portal confirms its app; Play account metadata alone is insufficient for ownership authentication."
+    },
+    {
+      "id": "ecourts",
+      "name": "eCourts Services",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "eCommittee, Supreme Court of India / NIC",
+      "package_id": "in.gov.ecourts.eCourtsServices",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.ecourts.eCourtsServices",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check case status and court details.",
+        "hi": "मुकदमे की स्थिति और अदालत की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.ecourts.eCourtsServices"
+    },
+    {
+      "id": "trai-dnd",
+      "name": "TRAI DND",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Telecom Regulatory Authority of India",
+      "package_id": "trai.gov.in.dnd",
+      "url": "https://play.google.com/store/apps/details?id=trai.gov.in.dnd",
+      "languages": [],
+      "why_helpful": {
+        "en": "Register complaints about unsolicited telecom messages.",
+        "hi": "अनचाहे टेलीकॉम संदेशों की शिकायत करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=trai.gov.in.dnd"
+    },
+    {
+      "id": "trai-apps",
+      "name": "TRAI APPS",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Telecom Regulatory Authority of India",
+      "package_id": "trai.gov.in.uniapp",
+      "url": "https://play.google.com/store/apps/details?id=trai.gov.in.uniapp",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access TRAI telecom consumer utilities.",
+        "hi": "ट्राई की उपभोक्ता सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=trai.gov.in.uniapp"
+    },
+    {
+      "id": "sanchar-saathi",
+      "name": "Sanchar Saathi",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Department of Telecommunications",
+      "package_id": "com.dot.app.sancharsaathi",
+      "url": "https://play.google.com/store/apps/details?id=com.dot.app.sancharsaathi",
+      "languages": [],
+      "why_helpful": {
+        "en": "Report suspicious telecom fraud and manage mobile connections.",
+        "hi": "संदिग्ध टेलीकॉम धोखाधड़ी की रिपोर्ट और मोबाइल कनेक्शन देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.dot.app.sancharsaathi"
+    },
+    {
+      "id": "irctc-food-on-track",
+      "name": "IRCTC eCatering Food on Track",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Indian Railway Catering and Tourism Corporation (IRCTC)",
+      "package_id": "com.irctc.fot",
+      "url": "https://play.google.com/store/apps/details?id=com.irctc.fot",
+      "languages": [],
+      "why_helpful": {
+        "en": "Order meals for delivery to your train seat.",
+        "hi": "ट्रेन में अपनी सीट पर खाना मँगाएँ।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.irctc.fot"
+    },
+    {
+      "id": "irctc-menu",
+      "name": "Menu On Rails",
+      "type": "app",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Indian Railway Catering and Tourism Corporation (IRCTC)",
+      "package_id": "com.irctc.menuonrails",
+      "url": "https://play.google.com/store/apps/details?id=com.irctc.menuonrails",
+      "languages": [],
+      "why_helpful": {
+        "en": "See the official train catering menu and rates.",
+        "hi": "ट्रेन में खाने के आधिकारिक मेनू और दाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.irctc.menuonrails"
+    },
+    {
+      "id": "mobile-dost",
+      "name": "Mobile Dost",
+      "type": "app",
+      "category": "state_services",
+      "state": "Jammu and Kashmir",
+      "official_owner": "Jammu and Kashmir Information Technology Department",
+      "package_id": "com.mobile.dost.jk",
+      "url": "https://play.google.com/store/apps/details?id=com.mobile.dost.jk",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find citizen services and helplines in Jammu and Kashmir.",
+        "hi": "जम्मू-कश्मीर की जनसेवाएँ और हेल्पलाइन देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.mobile.dost.jk"
+    },
+    {
+      "id": "trai-myspeed",
+      "name": "TRAI MySpeed",
+      "type": "app",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Telecom Regulatory Authority of India (TRAI)",
+      "package_id": "trai.gov.in.myspeed",
+      "url": "https://play.google.com/store/apps/details?id=trai.gov.in.myspeed",
+      "languages": [],
+      "why_helpful": {
+        "en": "Test mobile and Wi-Fi speed with the regulator app.",
+        "hi": "दूरसंचार नियामक के ऐप से मोबाइल और वाई-फाई गति जाँचें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=trai.gov.in.myspeed"
+    },
+    {
+      "id": "jan-aushadhi",
+      "name": "Jan Aushadhi Sugam (PMBI)",
+      "type": "app",
+      "category": "health",
+      "state": "central",
+      "official_owner": "Pharmaceuticals & Medical Devices Bureau of India",
+      "package_id": "in.gov.pmbjp",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.pmbjp",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find affordable generic medicines and Jan Aushadhi centres.",
+        "hi": "किफायती जेनेरिक दवाइयाँ और जन औषधि केंद्र खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=in.gov.pmbjp"
+    },
+    {
+      "id": "sugamya-bharat",
+      "name": "Sugamya Bharat App",
+      "type": "app",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Department of Empowerment of Persons with Disabilities",
+      "package_id": "com.geostat.sugamyabharatMOH",
+      "url": "https://play.google.com/store/apps/details?id=com.geostat.sugamyabharatMOH",
+      "languages": [],
+      "why_helpful": {
+        "en": "Report accessibility obstacles and track issues.",
+        "hi": "सुगम्यता की बाधाओं की शिकायत करें और स्थिति देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=com.geostat.sugamyabharatMOH"
+    },
+    {
+      "id": "saphalam-kite",
+      "name": "Saphalam KITE",
+      "type": "app",
+      "category": "results",
+      "state": "Kerala",
+      "official_owner": "Kerala Infrastructure and Technology for Education (KITE)",
+      "package_id": "gov.kerala.kite.results",
+      "url": "https://play.google.com/store/apps/details?id=gov.kerala.kite.results",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check official Kerala SSLC, HSE and VHSE exam results.",
+        "hi": "केरल एसएसएलसी, एचएसई और वीएचएसई के परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://play.google.com/store/apps/details?id=gov.kerala.kite.results"
+    },
+    {
+      "id": "india-portal",
+      "name": "National Portal of India",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of Electronics & IT / NIC",
+      "package_id": null,
+      "url": "https://www.india.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Explore Indian government information and services.",
+        "hi": "भारत सरकार की जानकारी और सेवाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.india.gov.in/"
+    },
+    {
+      "id": "igod",
+      "name": "Integrated Government Online Directory",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "National Informatics Centre",
+      "package_id": null,
+      "url": "https://igod.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official government ministry and department websites.",
+        "hi": "सरकारी मंत्रालयों और विभागों की आधिकारिक वेबसाइटें खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://igod.gov.in/"
+    },
+    {
+      "id": "igod-states",
+      "name": "Government State Directory",
+      "type": "site",
+      "category": "state_services",
+      "state": "central",
+      "official_owner": "National Informatics Centre",
+      "package_id": null,
+      "url": "https://igod.gov.in/sg/states",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find the directory of state and UT government websites.",
+        "hi": "राज्यों और केंद्रशासित प्रदेशों की सरकारी वेबसाइटें खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://igod.gov.in/sg/states"
+    },
+    {
+      "id": "umang-web",
+      "name": "UMANG Web",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NeGD",
+      "package_id": null,
+      "url": "https://web.umang.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access digital government services in a browser.",
+        "hi": "ब्राउज़र में सरकारी डिजिटल सेवाएँ खोलें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://web.umang.gov.in/"
+    },
+    {
+      "id": "digilocker-web",
+      "name": "DigiLocker Web",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NeGD",
+      "package_id": null,
+      "url": "https://www.digilocker.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Retrieve and share issued digital documents.",
+        "hi": "जारी किए गए डिजिटल दस्तावेज़ प्राप्त और साझा करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.digilocker.gov.in/"
+    },
+    {
+      "id": "uidai",
+      "name": "UIDAI Aadhaar Services",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Unique Identification Authority of India",
+      "package_id": null,
+      "url": "https://uidai.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Aadhaar updates, enrolment and support.",
+        "hi": "आधार अपडेट, नामांकन और सहायता की जानकारी लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://uidai.gov.in/"
+    },
+    {
+      "id": "mparivahan-web",
+      "name": "mParivahan Web",
+      "type": "site",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Ministry of Road Transport and Highways",
+      "package_id": null,
+      "url": "https://mparivahan.parivahan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find vehicle and driving-related services by state.",
+        "hi": "राज्यवार वाहन और ड्राइविंग सेवाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mparivahan.parivahan.gov.in/"
+    },
+    {
+      "id": "sarathi",
+      "name": "Sarathi Driving Licence",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of Road Transport and Highways",
+      "package_id": null,
+      "url": "https://sarathi.parivahan.gov.in/sarathiservice/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for or manage driving licence services.",
+        "hi": "ड्राइविंग लाइसेंस के आवेदन और सेवाएँ लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://sarathi.parivahan.gov.in/sarathiservice/"
+    },
+    {
+      "id": "passport",
+      "name": "Passport Seva",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of External Affairs",
+      "package_id": null,
+      "url": "https://www.passportindia.gov.in/psp/ApplyPassport",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Indian passport services.",
+        "hi": "भारतीय पासपोर्ट सेवाओं के लिए आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.passportindia.gov.in/psp/ApplyPassport"
+    },
+    {
+      "id": "income-tax",
+      "name": "Income Tax e-Filing",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Income Tax Department",
+      "package_id": null,
+      "url": "https://www.incometax.gov.in/iec/foportal/",
+      "languages": [],
+      "why_helpful": {
+        "en": "File income tax returns and access tax services.",
+        "hi": "आयकर रिटर्न भरें और कर सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/"
+    },
+    {
+      "id": "eci",
+      "name": "Election Commission of India",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": null,
+      "url": "https://www.eci.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official election notices and voter guidance.",
+        "hi": "आधिकारिक चुनाव सूचना और मतदाता मार्गदर्शन देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.eci.gov.in/"
+    },
+    {
+      "id": "eci-voters",
+      "name": "ECI Voter Services Portal",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": null,
+      "url": "https://voters.eci.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Register as a voter and correct electoral details.",
+        "hi": "मतदाता पंजीकरण और मतदाता विवरण सुधार करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://voters.eci.gov.in/"
+    },
+    {
+      "id": "eci-electoral-search",
+      "name": "ECI Electoral Search",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": null,
+      "url": "https://electoralsearch.eci.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Search your name in the electoral roll.",
+        "hi": "मतदाता सूची में अपना नाम खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.eci.gov.in/faq/en/how-to-register/"
+    },
+    {
+      "id": "eci-service-voters",
+      "name": "ECI Service Voters",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": null,
+      "url": "https://www.eci.gov.in/service-voters",
+      "languages": [],
+      "why_helpful": {
+        "en": "Learn about service voter registration.",
+        "hi": "सेवा मतदाता पंजीकरण की जानकारी लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.eci.gov.in/service-voters"
+    },
+    {
+      "id": "ecinet-web",
+      "name": "ECINET Web",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Election Commission of India",
+      "package_id": null,
+      "url": "https://ecinet.eci.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find unified Election Commission digital services.",
+        "hi": "चुनाव आयोग की एकीकृत डिजिटल सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ecinet.eci.gov.in/"
+    },
+    {
+      "id": "ecourts-portal",
+      "name": "eCourts",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "eCommittee, Supreme Court of India",
+      "package_id": null,
+      "url": "https://ecourts.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find judicial information and eCourts services.",
+        "hi": "अदालत की जानकारी और ई-कोर्ट सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ecourts.gov.in/"
+    },
+    {
+      "id": "jeevan-pramaan",
+      "name": "Jeevan Pramaan",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NIC",
+      "package_id": null,
+      "url": "https://jeevanpramaan.gov.in/v2.0/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Get information about digital life certificates for pensions.",
+        "hi": "पेंशन के डिजिटल जीवन प्रमाणपत्र की जानकारी लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://jeevanpramaan.gov.in/v2.0/"
+    },
+    {
+      "id": "jeevan-pramaan-download",
+      "name": "Jeevan Pramaan App Download Guide",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NIC",
+      "package_id": null,
+      "url": "https://jeevanpramaan.gov.in/v2.0/apppackage/appdownload",
+      "languages": [],
+      "why_helpful": {
+        "en": "Learn how to use approved life-certificate software.",
+        "hi": "स्वीकृत जीवन प्रमाणपत्र सॉफ्टवेयर का तरीका जानें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://jeevanpramaan.gov.in/v2.0/apppackage/appdownload"
+    },
+    {
+      "id": "epfo-member",
+      "name": "EPFO Member Portal",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Employees Provident Fund Organisation",
+      "package_id": null,
+      "url": "https://unifiedportal-mem.epfindia.gov.in/memberinterface/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access EPF member information and services.",
+        "hi": "ईपीएफ सदस्य की जानकारी और सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
+    },
+    {
+      "id": "nsp",
+      "name": "National Scholarship Portal",
+      "type": "site",
+      "category": "education",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NIC",
+      "package_id": null,
+      "url": "https://scholarships.gov.in/Students",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for eligible national scholarships.",
+        "hi": "पात्र राष्ट्रीय छात्रवृत्ति के लिए आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://scholarships.gov.in/Students"
+    },
+    {
+      "id": "nsp-scholarships",
+      "name": "NSP Scholarship List",
+      "type": "site",
+      "category": "education",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NIC",
+      "package_id": null,
+      "url": "https://scholarships.gov.in/All-Scholarships",
+      "languages": [],
+      "why_helpful": {
+        "en": "Browse current scholarship programmes and deadlines.",
+        "hi": "मौजूदा छात्रवृत्तियाँ और अंतिम तिथियाँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://scholarships.gov.in/All-Scholarships"
+    },
+    {
+      "id": "pmkisan-web",
+      "name": "PM-KISAN",
+      "type": "site",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture and Farmers Welfare",
+      "package_id": null,
+      "url": "https://pmkisan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find farmer support payment information.",
+        "hi": "किसान सहायता भुगतान की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://pmkisan.gov.in/"
+    },
+    {
+      "id": "pmkisan-status",
+      "name": "PM-KISAN Status",
+      "type": "site",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture and Farmers Welfare",
+      "package_id": null,
+      "url": "https://www.pmkisan.gov.in/beneficiarystatus_new.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check your PM-KISAN payment status.",
+        "hi": "पीएम-किसान भुगतान की स्थिति जाँचें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.pmkisan.gov.in/beneficiarystatus_new.aspx"
+    },
+    {
+      "id": "pmkisan-list",
+      "name": "PM-KISAN Beneficiary List",
+      "type": "site",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture and Farmers Welfare",
+      "package_id": null,
+      "url": "https://www.pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find PM-KISAN beneficiary lists by location.",
+        "hi": "स्थान के अनुसार पीएम-किसान लाभार्थी सूची देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx"
+    },
+    {
+      "id": "pmfby",
+      "name": "PM Fasal Bima Yojana",
+      "type": "site",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture and Farmers Welfare",
+      "package_id": null,
+      "url": "https://pmfby.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access crop insurance applications and status.",
+        "hi": "फसल बीमा आवेदन और स्थिति देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://pmfby.gov.in/"
+    },
+    {
+      "id": "soil-health",
+      "name": "Soil Health Card",
+      "type": "site",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture and Farmers Welfare",
+      "package_id": null,
+      "url": "https://soilhealth.dac.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find information about soil testing recommendations.",
+        "hi": "मिट्टी परीक्षण और सिफारिश की जानकारी लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.nic.gov.in/project/soil-health-card-portal/"
+    },
+    {
+      "id": "enam",
+      "name": "National Agriculture Market (e-NAM)",
+      "type": "site",
+      "category": "farming",
+      "state": "central",
+      "official_owner": "Ministry of Agriculture and Farmers Welfare",
+      "package_id": null,
+      "url": "https://enam.gov.in/web/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find the government agricultural trading platform.",
+        "hi": "सरकारी कृषि व्यापार मंच खोलें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158169&id=158169&lang=1&reg=3"
+    },
+    {
+      "id": "pmjdy",
+      "name": "PM Jan Dhan Yojana",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Department of Financial Services",
+      "package_id": null,
+      "url": "https://pmjdy.gov.in/scheme-detail.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Learn about basic bank accounts and financial inclusion.",
+        "hi": "जन धन बैंक खाते और वित्तीय समावेशन जानें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://pmjdy.gov.in/scheme-detail.aspx"
+    },
+    {
+      "id": "udyam",
+      "name": "Udyam MSME Registration",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Ministry of MSME",
+      "package_id": null,
+      "url": "https://www.udyamregistration.gov.in/Important.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Learn about free official MSME registration.",
+        "hi": "निःशुल्क आधिकारिक एमएसएमई पंजीकरण जानें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.udyamregistration.gov.in/Important.aspx"
+    },
+    {
+      "id": "mofpi-pmfme",
+      "name": "PMFME Assistance",
+      "type": "site",
+      "category": "money",
+      "state": "central",
+      "official_owner": "Ministry of Food Processing Industries",
+      "package_id": null,
+      "url": "https://mofpi.gov.in/schemes/pmfme",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find micro-food-processing enterprise assistance.",
+        "hi": "सूक्ष्म खाद्य प्रसंस्करण उद्यम सहायता देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mofpi.gov.in/schemes/pmfme"
+    },
+    {
+      "id": "pmjay-beneficiary",
+      "name": "Ayushman Bharat Beneficiary",
+      "type": "site",
+      "category": "health",
+      "state": "central",
+      "official_owner": "National Health Authority",
+      "package_id": null,
+      "url": "https://beneficiary.nha.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check beneficiary access to Ayushman Bharat cover.",
+        "hi": "आयुष्मान भारत लाभार्थी सेवाओं की जानकारी लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://rmlh.mohfw.gov.in/index1.aspx?langid=2&lev=2&lid=3614&lsid=2561"
+    },
+    {
+      "id": "cowin",
+      "name": "CoWIN",
+      "type": "site",
+      "category": "health",
+      "state": "central",
+      "official_owner": "Ministry of Health and Family Welfare",
+      "package_id": null,
+      "url": "https://www.cowin.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access vaccination certificates and supported services.",
+        "hi": "टीकाकरण प्रमाणपत्र और उपलब्ध सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.cowin.gov.in/",
+      "verification_note": "Official page exists; no current live vaccination-slot transaction was tested."
+    },
+    {
+      "id": "cowin-verify",
+      "name": "CoWIN Certificate Verification",
+      "type": "site",
+      "category": "health",
+      "state": "central",
+      "official_owner": "Ministry of Health and Family Welfare",
+      "package_id": null,
+      "url": "https://verify.cowin.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Verify COVID vaccination certificate QR codes.",
+        "hi": "कोविड टीकाकरण प्रमाणपत्र का QR सत्यापित करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.cowin.gov.in/"
+    },
+    {
+      "id": "ncs-web",
+      "name": "National Career Service",
+      "type": "site",
+      "category": "jobs",
+      "state": "central",
+      "official_owner": "Ministry of Labour & Employment",
+      "package_id": null,
+      "url": "https://ncs.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find jobs, counselling and job fairs.",
+        "hi": "नौकरियाँ, सलाह और रोजगार मेले खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ncs.gov.in/"
+    },
+    {
+      "id": "ncs-gov-jobs",
+      "name": "NCS Government Vacancies Directory",
+      "type": "site",
+      "category": "jobs",
+      "state": "central",
+      "official_owner": "Ministry of Labour & Employment",
+      "package_id": null,
+      "url": "https://ncs.gov.in/devPortalList",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find links to official government recruitment pages.",
+        "hi": "आधिकारिक सरकारी भर्ती पृष्ठों के लिंक खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://ncs.gov.in/"
+    },
+    {
+      "id": "upsc",
+      "name": "UPSC",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Union Public Service Commission",
+      "package_id": null,
+      "url": "https://www.upsc.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read UPSC recruitment and examination notices.",
+        "hi": "यूपीएससी की भर्ती और परीक्षा सूचना पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.upsc.gov.in/"
+    },
+    {
+      "id": "upsc-results",
+      "name": "UPSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "Union Public Service Commission",
+      "package_id": null,
+      "url": "https://cms.upsc.gov.in/results/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See official UPSC examination result links.",
+        "hi": "यूपीएससी परीक्षा परिणामों के आधिकारिक लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cms.upsc.gov.in/results/"
+    },
+    {
+      "id": "upsc-active",
+      "name": "UPSC Active Examinations",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Union Public Service Commission",
+      "package_id": null,
+      "url": "https://www.upsc.gov.in/examinations/active-examinations",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find ongoing UPSC examinations and notices.",
+        "hi": "चल रही यूपीएससी परीक्षाएँ और सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.upsc.gov.in/examinations/active-examinations"
+    },
+    {
+      "id": "ssc",
+      "name": "Staff Selection Commission",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Staff Selection Commission",
+      "package_id": null,
+      "url": "https://ssc.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find SSC recruitment notices and results.",
+        "hi": "एसएससी की भर्ती सूचना और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ssc.gov.in/"
+    },
+    {
+      "id": "ibps",
+      "name": "IBPS Updates",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Institute of Banking Personnel Selection",
+      "package_id": null,
+      "url": "https://www.ibps.in/index.php/crp-updates/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See current bank recruitment notices and result updates.",
+        "hi": "बैंक भर्ती सूचना और परिणाम अपडेट देखें।"
+      },
+      "status": "unverified",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://www.ibps.in/index.php/crp-updates/",
+      "review_note": "Publisher is an autonomous society and public trust; government ownership or control is not established.",
+      "review_source": "https://www.ibps.in/index.php/overviewofibps/"
+    },
+    {
+      "id": "sbi-careers",
+      "name": "SBI Careers",
+      "type": "site",
+      "category": "jobs",
+      "state": "central",
+      "official_owner": "State Bank of India",
+      "package_id": null,
+      "url": "https://sbi.bank.in/web/careers/Current-openings",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official SBI job openings.",
+        "hi": "एसबीआई की आधिकारिक नौकरियाँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://sbi.bank.in/web/careers/Current-openings"
+    },
+    {
+      "id": "rrb-chandigarh",
+      "name": "Railway Recruitment Board Chandigarh",
+      "type": "site",
+      "category": "jobs",
+      "state": "central",
+      "official_owner": "Railway Recruitment Board Chandigarh",
+      "package_id": null,
+      "url": "https://www.rrbcdg.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read official railway recruitment announcements.",
+        "hi": "रेलवे भर्ती बोर्ड की आधिकारिक सूचनाएँ पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://indianrailways.gov.in/ministry/our-organisation"
+    },
+    {
+      "id": "rrb-cen",
+      "name": "RRB Chandigarh Recruitment Notices",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Railway Recruitment Board Chandigarh",
+      "package_id": null,
+      "url": "https://www.rrbcdg.gov.in/employment-notices.php",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find railway centralised employment notices.",
+        "hi": "रेलवे की केंद्रीकृत भर्ती सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://indianrailways.gov.in/ministry/our-organisation"
+    },
+    {
+      "id": "nta",
+      "name": "National Testing Agency",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://nta.ac.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check official NTA examinations and public notices.",
+        "hi": "एनटीए की परीक्षाएँ और सार्वजनिक सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://nta.ac.in/"
+    },
+    {
+      "id": "jee-main",
+      "name": "JEE Main Official",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://jeemain.nta.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Get official JEE Main notices and applications.",
+        "hi": "जेईई मेन की आधिकारिक सूचना और आवेदन देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://jeemain.nta.nic.in/"
+    },
+    {
+      "id": "jee-documents",
+      "name": "JEE Main Notifications",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://jeemain.nta.nic.in/documents/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read JEE Main 2027 syllabus, bulletin and notifications.",
+        "hi": "जेईई मेन 2027 पाठ्यक्रम और सूचनाएँ पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://jeemain.nta.nic.in/documents/"
+    },
+    {
+      "id": "jee-results",
+      "name": "JEE Main 2026 Score Card Links",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://jeemain.nta.nic.in/candidate-activity-2026/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official JEE Main 2026 score-card links.",
+        "hi": "जेईई मेन 2026 स्कोर कार्ड लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://jeemain.nta.nic.in/candidate-activity-2026/"
+    },
+    {
+      "id": "ugc-net",
+      "name": "UGC-NET",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://ugcnet.nta.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check official NTA examinations and public notices.",
+        "hi": "एनटीए की परीक्षाएँ और सार्वजनिक सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-17",
+      "source_url": "https://ugcnet.nta.nic.in/"
+    },
+    {
+      "id": "neet",
+      "name": "NEET UG Official",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://neet.nta.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See official NEET-UG announcements.",
+        "hi": "नीट यूजी की आधिकारिक घोषणाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://neet.nta.nic.in/"
+    },
+    {
+      "id": "neet-notices",
+      "name": "NEET UG Notices",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://neet.nta.nic.in/public-notices/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read NEET-UG public notices.",
+        "hi": "नीट यूजी की सार्वजनिक सूचनाएँ पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://neet.nta.nic.in/public-notices/"
+    },
+    {
+      "id": "neet-results",
+      "name": "NEET UG 2026 Score Card",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://neet.nta.nic.in/score-card-for-neet-ug-2026/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find the official NEET-UG 2026 score-card link.",
+        "hi": "नीट यूजी 2026 स्कोर कार्ड का आधिकारिक लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://neet.nta.nic.in/score-card-for-neet-ug-2026/"
+    },
+    {
+      "id": "cuet",
+      "name": "CUET UG Official",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://cuet.nta.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official CUET-UG admissions and announcements.",
+        "hi": "सीयूईटी यूजी प्रवेश और घोषणाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cuet.nta.nic.in/"
+    },
+    {
+      "id": "cuet-notices",
+      "name": "CUET UG Notices",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://cuet.nta.nic.in/document-category/public-notice/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read official CUET-UG public notices.",
+        "hi": "सीयूईटी यूजी की आधिकारिक सूचनाएँ पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cuet.nta.nic.in/document-category/public-notice/"
+    },
+    {
+      "id": "cuet-results",
+      "name": "CUET UG 2026 Score Card",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "National Testing Agency",
+      "package_id": null,
+      "url": "https://cuet.nta.nic.in/score-card-for-cuetug-2026/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find the official CUET-UG 2026 score-card link.",
+        "hi": "सीयूईटी यूजी 2026 स्कोर कार्ड लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cuet.nta.nic.in/score-card-for-cuetug-2026/"
+    },
+    {
+      "id": "gate2027",
+      "name": "GATE 2027 Official",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Indian Institute of Technology Madras",
+      "package_id": null,
+      "url": "https://gate2027.iitm.ac.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read official GATE 2027 exam information.",
+        "hi": "गेट 2027 की आधिकारिक परीक्षा जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://gate2027.iitm.ac.in/"
+    },
+    {
+      "id": "gate2027-notices",
+      "name": "GATE 2027 Notifications",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Indian Institute of Technology Madras",
+      "package_id": null,
+      "url": "https://gate2027.iitm.ac.in/notifications",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check current GATE 2027 application and exam updates.",
+        "hi": "गेट 2027 आवेदन और परीक्षा अपडेट देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://gate2027.iitm.ac.in/notifications"
+    },
+    {
+      "id": "cbse",
+      "name": "CBSE Examination Circulars",
+      "type": "site",
+      "category": "exams",
+      "state": "central",
+      "official_owner": "Central Board of Secondary Education",
+      "package_id": null,
+      "url": "https://www.cbse.gov.in/cbsenew/examination_circular.html",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read CBSE board examination notices.",
+        "hi": "सीबीएसई बोर्ड परीक्षा की सूचनाएँ पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.cbse.gov.in/cbsenew/examination_circular.html"
+    },
+    {
+      "id": "mygov-web",
+      "name": "MyGov India",
+      "type": "site",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Ministry of Electronics & IT",
+      "package_id": null,
+      "url": "https://www.mygov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Explore public participation and government initiatives.",
+        "hi": "जनभागीदारी और सरकारी पहल खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.mygov.in/"
+    },
+    {
+      "id": "myscheme",
+      "name": "MyScheme",
+      "type": "site",
+      "category": "welfare",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT / NeGD",
+      "package_id": null,
+      "url": "https://www.myscheme.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Discover government schemes suited to your needs.",
+        "hi": "अपनी जरूरत के अनुसार सरकारी योजनाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://transactions.myscheme.gov.in/"
+    },
+    {
+      "id": "nsportal-retired",
+      "name": "National Services Portal (retired)",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "National Informatics Centre",
+      "package_id": null,
+      "url": "https://services.india.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Retired national services directory; use india.gov.in.",
+        "hi": "पुरानी सेवा निर्देशिका; अब india.gov.in देखें।"
+      },
+      "status": "merged",
+      "replaced_by": "india-portal",
+      "last_verified": "2026-11-12",
+      "source_url": "https://services.india.gov.in/",
+      "verification_note": "Official service notice says discontinued 2026-05-15."
+    },
+    {
+      "id": "india-mapps",
+      "name": "Government of India AppStore",
+      "type": "site",
+      "category": "documents",
+      "state": "central",
+      "official_owner": "Ministry of Electronics and IT",
+      "package_id": null,
+      "url": "https://mapps.mgov.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find government mobile apps in its official directory.",
+        "hi": "आधिकारिक सरकारी मोबाइल ऐप निर्देशिका खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mapps.mgov.gov.in/",
+      "verification_note": "It may distribute APKs; BharatSeva app links only to verified Google Play packages."
+    },
+    {
+      "id": "haryana-state",
+      "name": "Haryana State Government",
+      "type": "site",
+      "category": "state_services",
+      "state": "Haryana",
+      "official_owner": "Government of Haryana",
+      "package_id": null,
+      "url": "https://haryana.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Haryana government departments and services.",
+        "hi": "हरियाणा की सरकारी सेवाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://haryana.gov.in/"
+    },
+    {
+      "id": "delhi-services",
+      "name": "Delhi e-District",
+      "type": "site",
+      "category": "state_services",
+      "state": "Delhi",
+      "official_owner": "Government of NCT of Delhi",
+      "package_id": null,
+      "url": "https://edistrict.delhi.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Delhi residence and other e-district services.",
+        "hi": "दिल्ली के प्रमाणपत्र और ई-डिस्ट्रिक्ट सेवाएँ लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://edistrict.delhi.gov.in/"
+    },
+    {
+      "id": "bihar-rtps",
+      "name": "Bihar ServiceOnline RTPS",
+      "type": "site",
+      "category": "state_services",
+      "state": "Bihar",
+      "official_owner": "Government of Bihar",
+      "package_id": null,
+      "url": "https://serviceonline.bihar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Bihar caste, residence and income services.",
+        "hi": "बिहार के जाति, आवास और आय प्रमाणपत्र बनवाएँ।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://serviceonline.bihar.gov.in/"
+    },
+    {
+      "id": "bihar-bpsc",
+      "name": "Bihar Public Service Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Bihar",
+      "official_owner": "Bihar Public Service Commission",
+      "package_id": null,
+      "url": "https://bpsc.bihar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Bihar PSC vacancies, examinations and results.",
+        "hi": "बिहार लोक सेवा आयोग की नौकरियाँ और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://bpsc.bihar.gov.in/"
+    },
+    {
+      "id": "bihar-bpsc-calendar",
+      "name": "BPSC Exam Calendar",
+      "type": "site",
+      "category": "exams",
+      "state": "Bihar",
+      "official_owner": "Bihar Public Service Commission",
+      "package_id": null,
+      "url": "https://bpsc.bihar.gov.in/exam-calendar/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check Bihar PSC examination dates.",
+        "hi": "बिहार लोक सेवा आयोग की परीक्षा तिथियाँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://bpsc.bihar.gov.in/exam-calendar/"
+    },
+    {
+      "id": "up-psc",
+      "name": "Uttar Pradesh PSC",
+      "type": "site",
+      "category": "jobs",
+      "state": "Uttar Pradesh",
+      "official_owner": "Uttar Pradesh Public Service Commission",
+      "package_id": null,
+      "url": "https://uppsc.up.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Uttar Pradesh civil-service recruitments and results.",
+        "hi": "उत्तर प्रदेश लोक सेवा भर्ती और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://uppsc.up.nic.in/Default.aspx/CandidatePages/PublicPages/PublicPages/PublicPages/CandidatePages/CandidatePages/OTRAppForm/OuterPages/CandidatePages/CandidatePages/FooterPages/OuterPages/CandidatePages/OuterPages/Other_PSC.aspx"
+    },
+    {
+      "id": "odisha-opsc",
+      "name": "Odisha Public Service Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Odisha",
+      "official_owner": "Odisha Public Service Commission",
+      "package_id": null,
+      "url": "https://opsc.gov.in/Public/OPSC/Default.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read Odisha PSC recruitment and result notices.",
+        "hi": "ओडिशा लोक सेवा भर्ती और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://opsc.gov.in/Public/OPSC/Default.aspx"
+    },
+    {
+      "id": "kerala-psc-results",
+      "name": "Kerala PSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "Kerala",
+      "official_owner": "Kerala Public Service Commission",
+      "package_id": null,
+      "url": "https://keralapsc.gov.in/result-notifications?tid=164",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read recent Kerala PSC result notifications.",
+        "hi": "केरल लोक सेवा परीक्षा परिणाम सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://keralapsc.gov.in/result-notifications?tid=164"
+    },
+    {
+      "id": "tn-psc",
+      "name": "Tamil Nadu PSC",
+      "type": "site",
+      "category": "jobs",
+      "state": "Tamil Nadu",
+      "official_owner": "Tamil Nadu Public Service Commission",
+      "package_id": null,
+      "url": "https://www.tnpsc.gov.in/English/Home.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Tamil Nadu PSC job notifications.",
+        "hi": "तमिलनाडु लोक सेवा आयोग की भर्ती सूचना देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.tnpsc.gov.in/English/Home.aspx"
+    },
+    {
+      "id": "tn-psc-results",
+      "name": "TNPSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "Tamil Nadu",
+      "official_owner": "Tamil Nadu Public Service Commission",
+      "package_id": null,
+      "url": "https://tnpsc.gov.in/English/Results.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check Tamil Nadu public service exam results.",
+        "hi": "तमिलनाडु लोक सेवा परीक्षा परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://tnpsc.gov.in/English/Results.aspx"
+    },
+    {
+      "id": "tn-psc-keys",
+      "name": "TNPSC Answer Keys",
+      "type": "site",
+      "category": "exams",
+      "state": "Tamil Nadu",
+      "official_owner": "Tamil Nadu Public Service Commission",
+      "package_id": null,
+      "url": "https://tnpsc.gov.in/english/answerkeys.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read published Tamil Nadu PSC examination answer keys.",
+        "hi": "तमिलनाडु लोक सेवा परीक्षा उत्तर-कुंजी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://tnpsc.gov.in/english/answerkeys.aspx"
+    },
+    {
+      "id": "raj-recruitment",
+      "name": "Rajasthan Recruitment Portal",
+      "type": "site",
+      "category": "jobs",
+      "state": "Rajasthan",
+      "official_owner": "Government of Rajasthan",
+      "package_id": null,
+      "url": "https://recruitment.rajasthan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Rajasthan application, admit-card and result services.",
+        "hi": "राजस्थान भर्ती, प्रवेशपत्र और परिणाम सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://recruitment.rajasthan.gov.in/"
+    },
+    {
+      "id": "mz-psc",
+      "name": "Mizoram Public Service Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Mizoram",
+      "official_owner": "Mizoram Public Service Commission",
+      "package_id": null,
+      "url": "https://mpsc.mizoram.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Mizoram PSC exam and result notices.",
+        "hi": "मिजोरम लोक सेवा परीक्षा और परिणाम सूचना देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mpsc.mizoram.gov.in/",
+      "verification_note": "Public index cached older page; re-check before showing live notices."
+    },
+    {
+      "id": "andaman-services",
+      "name": "A&N e-Seva",
+      "type": "site",
+      "category": "state_services",
+      "state": "Andaman and Nicobar Islands",
+      "official_owner": "Andaman and Nicobar Administration",
+      "package_id": null,
+      "url": "https://anieseva.andamannicobar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access Andaman and Nicobar online services.",
+        "hi": "अंडमान-निकोबार ऑनलाइन सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://anieseva.andamannicobar.gov.in/"
+    },
+    {
+      "id": "arunachal-eservices",
+      "name": "Arunachal eServices",
+      "type": "site",
+      "category": "state_services",
+      "state": "Arunachal Pradesh",
+      "official_owner": "Government of Arunachal Pradesh",
+      "package_id": null,
+      "url": "https://eservice.arunachal.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access Arunachal Pradesh citizen service applications.",
+        "hi": "अरुणाचल प्रदेश की नागरिक सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://eservice.arunachal.gov.in/"
+    },
+    {
+      "id": "assam-sewa",
+      "name": "Assam Sewa Setu",
+      "type": "site",
+      "category": "state_services",
+      "state": "Assam",
+      "official_owner": "Government of Assam",
+      "package_id": null,
+      "url": "https://sewasetu.assam.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access Assam government public services online.",
+        "hi": "असम की सरकारी नागरिक सेवाएँ ऑनलाइन लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.nic.gov.in/story/sewa-setu/"
+    },
+    {
+      "id": "chandigarh-eservices",
+      "name": "Chandigarh eServices",
+      "type": "site",
+      "category": "state_services",
+      "state": "Chandigarh",
+      "official_owner": "Chandigarh Administration",
+      "package_id": null,
+      "url": "https://chandigarhservices.chd.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Use Chandigarh government online services.",
+        "hi": "चंडीगढ़ की सरकारी ऑनलाइन सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://chandigarhservices.chd.gov.in/"
+    },
+    {
+      "id": "cg-sevasetu",
+      "name": "Chhattisgarh Sewa Setu",
+      "type": "site",
+      "category": "state_services",
+      "state": "Chhattisgarh",
+      "official_owner": "Government of Chhattisgarh",
+      "package_id": null,
+      "url": "https://sewasetu.cgstate.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Chhattisgarh public services.",
+        "hi": "छत्तीसगढ़ की नागरिक सेवाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cgstate.gov.in/hi"
+    },
+    {
+      "id": "cg-land",
+      "name": "Chhattisgarh Bhuiyan",
+      "type": "site",
+      "category": "state_services",
+      "state": "Chhattisgarh",
+      "official_owner": "Government of Chhattisgarh",
+      "package_id": null,
+      "url": "https://bhuiyan.cg.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Chhattisgarh land record services.",
+        "hi": "छत्तीसगढ़ भू-अभिलेख सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cgstate.gov.in/hi"
+    },
+    {
+      "id": "gujarat-digital",
+      "name": "Digital Gujarat",
+      "type": "site",
+      "category": "state_services",
+      "state": "Gujarat",
+      "official_owner": "Government of Gujarat",
+      "package_id": null,
+      "url": "https://digitalgujarat.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Gujarat government certificates and benefits.",
+        "hi": "गुजरात के प्रमाणपत्र और लाभ के लिए आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://digitalgujarat.gov.in/"
+    },
+    {
+      "id": "goa-online",
+      "name": "Goa Online",
+      "type": "site",
+      "category": "state_services",
+      "state": "Goa",
+      "official_owner": "Government of Goa",
+      "package_id": null,
+      "url": "https://www.goaonline.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access Goa online public services.",
+        "hi": "गोवा की ऑनलाइन सार्वजनिक सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.goaonline.gov.in/"
+    },
+    {
+      "id": "himachal-himseva",
+      "name": "Himachal HimSeva",
+      "type": "site",
+      "category": "state_services",
+      "state": "Himachal Pradesh",
+      "official_owner": "Government of Himachal Pradesh",
+      "package_id": null,
+      "url": "https://himseva.hp.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Use Himachal Pradesh citizen service portal.",
+        "hi": "हिमाचल प्रदेश की नागरिक सेवाएँ लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://himachal.nic.in/"
+    },
+    {
+      "id": "karnataka-app-dir",
+      "name": "Karnataka Government App Directory",
+      "type": "site",
+      "category": "state_services",
+      "state": "Karnataka",
+      "official_owner": "Government of Karnataka",
+      "package_id": null,
+      "url": "https://apps.karnataka.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Karnataka state government apps.",
+        "hi": "कर्नाटक सरकार के ऐप खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://karnataka.gov.in/"
+    },
+    {
+      "id": "mp-services",
+      "name": "MP Services",
+      "type": "site",
+      "category": "state_services",
+      "state": "Madhya Pradesh",
+      "official_owner": "Government of Madhya Pradesh",
+      "package_id": null,
+      "url": "https://services.mp.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Madhya Pradesh online services.",
+        "hi": "मध्य प्रदेश की ऑनलाइन सेवाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mp.gov.in/"
+    },
+    {
+      "id": "mp-edistrict",
+      "name": "MP e-District",
+      "type": "site",
+      "category": "state_services",
+      "state": "Madhya Pradesh",
+      "official_owner": "Government of Madhya Pradesh",
+      "package_id": null,
+      "url": "https://mpedistrict.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Madhya Pradesh e-district certificates.",
+        "hi": "मध्य प्रदेश ई-डिस्ट्रिक्ट प्रमाणपत्र के लिए आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mp.gov.in/"
+    },
+    {
+      "id": "nagaland-services",
+      "name": "Nagaland Services",
+      "type": "site",
+      "category": "state_services",
+      "state": "Nagaland",
+      "official_owner": "Government of Nagaland",
+      "package_id": null,
+      "url": "https://services.nagaland.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Nagaland government online applications.",
+        "hi": "नागालैंड की ऑनलाइन सरकारी सेवाएँ खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://nagaland.gov.in/"
+    },
+    {
+      "id": "nagaland-scholarships",
+      "name": "Nagaland Scholarships",
+      "type": "site",
+      "category": "education",
+      "state": "Nagaland",
+      "official_owner": "Government of Nagaland",
+      "package_id": null,
+      "url": "https://scholarship.nagaland.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Nagaland state scholarship services.",
+        "hi": "नागालैंड राज्य की छात्रवृत्तियाँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://nagaland.gov.in/"
+    },
+    {
+      "id": "rajasthan-sso",
+      "name": "Rajasthan Single Sign On",
+      "type": "site",
+      "category": "state_services",
+      "state": "Rajasthan",
+      "official_owner": "Government of Rajasthan",
+      "package_id": null,
+      "url": "https://sso.rajasthan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Sign in to supported Rajasthan government services.",
+        "hi": "राजस्थान की समर्थित सरकारी सेवाओं में लॉग इन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://rajasthan.gov.in/"
+    },
+    {
+      "id": "rajasthan-emitra",
+      "name": "Rajasthan eMitra",
+      "type": "site",
+      "category": "state_services",
+      "state": "Rajasthan",
+      "official_owner": "Government of Rajasthan",
+      "package_id": null,
+      "url": "https://emitra.rajasthan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Rajasthan citizen services and bill payments.",
+        "hi": "राजस्थान नागरिक सेवाएँ और बिल भुगतान देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://rajasthan.gov.in/"
+    },
+    {
+      "id": "rajasthan-sampark",
+      "name": "Rajasthan Sampark",
+      "type": "site",
+      "category": "state_services",
+      "state": "Rajasthan",
+      "official_owner": "Government of Rajasthan",
+      "package_id": null,
+      "url": "https://sampark.rajasthan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Submit Rajasthan public grievances.",
+        "hi": "राजस्थान में जन शिकायत दर्ज करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://rajasthan.gov.in/"
+    },
+    {
+      "id": "wb-edistrict",
+      "name": "West Bengal eDistrict",
+      "type": "site",
+      "category": "state_services",
+      "state": "West Bengal",
+      "official_owner": "Government of West Bengal",
+      "package_id": null,
+      "url": "https://edistrict.wb.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find West Bengal certificate and e-district services.",
+        "hi": "पश्चिम बंगाल के प्रमाणपत्र और ई-डिस्ट्रिक्ट सेवाएँ लें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://edistrict.wb.gov.in/"
+    },
+    {
+      "id": "puducherry-services",
+      "name": "Puducherry Online Services",
+      "type": "site",
+      "category": "state_services",
+      "state": "Puducherry",
+      "official_owner": "Government of Puducherry",
+      "package_id": null,
+      "url": "https://py.gov.in/onlineservices",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Puducherry department service links.",
+        "hi": "पुदुचेरी के विभागीय सेवा लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://py.gov.in/onlineservices"
+    },
+    {
+      "id": "puducherry-jobs",
+      "name": "Puducherry Recruitment",
+      "type": "site",
+      "category": "jobs",
+      "state": "Puducherry",
+      "official_owner": "Government of Puducherry",
+      "package_id": null,
+      "url": "https://recruitment.py.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See official Puducherry public vacancies.",
+        "hi": "पुदुचेरी की आधिकारिक सरकारी भर्तियाँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://py.gov.in/onlineservices"
+    },
+    {
+      "id": "puducherry-edistrict",
+      "name": "Puducherry eDistrict",
+      "type": "site",
+      "category": "state_services",
+      "state": "Puducherry",
+      "official_owner": "Government of Puducherry",
+      "package_id": null,
+      "url": "https://edistrict.py.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Puducherry revenue and e-district services.",
+        "hi": "पुदुचेरी के राजस्व और ई-डिस्ट्रिक्ट आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://py.gov.in/onlineservices"
+    },
+    {
+      "id": "puducherry-land",
+      "name": "Puducherry Nilamagal Land Records",
+      "type": "site",
+      "category": "state_services",
+      "state": "Puducherry",
+      "official_owner": "Government of Puducherry",
+      "package_id": null,
+      "url": "https://nilamagal.py.gov.in/public/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Puducherry land records.",
+        "hi": "पुदुचेरी के भू-अभिलेख देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://revenue.py.gov.in/state_govt_list.html"
+    },
+    {
+      "id": "puducherry-registration",
+      "name": "Puducherry Registration",
+      "type": "site",
+      "category": "state_services",
+      "state": "Puducherry",
+      "official_owner": "Government of Puducherry",
+      "package_id": null,
+      "url": "https://regn.py.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Puducherry registration services.",
+        "hi": "पुदुचेरी की पंजीकरण सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://py.gov.in/onlineservices"
+    },
+    {
+      "id": "delhi-metro-web",
+      "name": "Delhi Metro Official Website",
+      "type": "site",
+      "category": "travel",
+      "state": "Delhi",
+      "official_owner": "Delhi Metro Rail Corporation",
+      "package_id": null,
+      "url": "https://new.delhimetrorail.com/en",
+      "languages": [],
+      "why_helpful": {
+        "en": "Plan Delhi Metro journeys and calculate fares.",
+        "hi": "दिल्ली मेट्रो यात्रा की योजना और किराया देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://new.delhimetrorail.com/en"
+    },
+    {
+      "id": "delhi-metro-map",
+      "name": "Delhi Metro Network Map",
+      "type": "site",
+      "category": "travel",
+      "state": "Delhi",
+      "official_owner": "Delhi Metro Rail Corporation",
+      "package_id": null,
+      "url": "https://new.delhimetrorail.com/en/network_map",
+      "languages": [],
+      "why_helpful": {
+        "en": "View Delhi Metro official route map.",
+        "hi": "दिल्ली मेट्रो का आधिकारिक रूट मैप देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://new.delhimetrorail.com/en/network_map"
+    },
+    {
+      "id": "ihmcl",
+      "name": "IHMCL FASTag Guidance",
+      "type": "site",
+      "category": "travel",
+      "state": "central",
+      "official_owner": "Indian Highways Management Company Limited",
+      "package_id": null,
+      "url": "https://ihmcl.co.in/faq/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Learn official FASTag purchase and recharge guidance.",
+        "hi": "आधिकारिक फास्टैग खरीद और रिचार्ज निर्देश पढ़ें।"
+      },
+      "status": "unverified",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://ihmcl.co.in/faq/",
+      "review_note": "Publisher is a joint venture; government ownership or control is not established by the current evidence.",
+      "review_source": "https://ihmcl.co.in/about-us/"
+    },
+    {
+      "id": "state-andaman-and-nicobar-islands",
+      "name": "Andaman and Nicobar Islands Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Andaman and Nicobar Islands",
+      "official_owner": "Government of Andaman and Nicobar Islands",
+      "package_id": null,
+      "url": "https://andamannicobar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Andaman and Nicobar Islands government information and departments.",
+        "hi": "Andaman and Nicobar Islands की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://andamannicobar.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-andhra-pradesh",
+      "name": "Andhra Pradesh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Andhra Pradesh",
+      "official_owner": "Government of Andhra Pradesh",
+      "package_id": null,
+      "url": "https://ap.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Andhra Pradesh government information and departments.",
+        "hi": "Andhra Pradesh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ap.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-arunachal-pradesh",
+      "name": "Arunachal Pradesh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Arunachal Pradesh",
+      "official_owner": "Government of Arunachal Pradesh",
+      "package_id": null,
+      "url": "https://arunachalpradesh.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Arunachal Pradesh government information and departments.",
+        "hi": "Arunachal Pradesh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://arunachalpradesh.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-chhattisgarh",
+      "name": "Chhattisgarh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Chhattisgarh",
+      "official_owner": "Government of Chhattisgarh",
+      "package_id": null,
+      "url": "https://cgstate.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Chhattisgarh government information and departments.",
+        "hi": "Chhattisgarh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://cgstate.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-dadra-and-nagar-haveli-and-daman-and-diu",
+      "name": "Dadra and Nagar Haveli and Daman and Diu Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "official_owner": "Government of Dadra and Nagar Haveli and Daman and Diu",
+      "package_id": null,
+      "url": "https://ddd.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Dadra and Nagar Haveli and Daman and Diu government information and departments.",
+        "hi": "Dadra and Nagar Haveli and Daman and Diu की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ddd.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-goa",
+      "name": "Goa Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Goa",
+      "official_owner": "Government of Goa",
+      "package_id": null,
+      "url": "https://www.goa.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Goa government information and departments.",
+        "hi": "Goa की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.goa.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-himachal-pradesh",
+      "name": "Himachal Pradesh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Himachal Pradesh",
+      "official_owner": "Government of Himachal Pradesh",
+      "package_id": null,
+      "url": "https://himachal.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Himachal Pradesh government information and departments.",
+        "hi": "Himachal Pradesh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://himachal.nic.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-jharkhand",
+      "name": "Jharkhand Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Jharkhand",
+      "official_owner": "Government of Jharkhand",
+      "package_id": null,
+      "url": "https://jharkhand.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Jharkhand government information and departments.",
+        "hi": "Jharkhand की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://jharkhand.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-karnataka",
+      "name": "Karnataka Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Karnataka",
+      "official_owner": "Government of Karnataka",
+      "package_id": null,
+      "url": "https://karnataka.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Karnataka government information and departments.",
+        "hi": "Karnataka की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://karnataka.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-kerala",
+      "name": "Kerala Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Kerala",
+      "official_owner": "Government of Kerala",
+      "package_id": null,
+      "url": "https://kerala.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Kerala government information and departments.",
+        "hi": "Kerala की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://kerala.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-ladakh",
+      "name": "Ladakh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Ladakh",
+      "official_owner": "Government of Ladakh",
+      "package_id": null,
+      "url": "https://ladakh.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Ladakh government information and departments.",
+        "hi": "Ladakh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://ladakh.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-lakshadweep",
+      "name": "Lakshadweep Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Lakshadweep",
+      "official_owner": "Government of Lakshadweep",
+      "package_id": null,
+      "url": "https://lakshadweep.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Lakshadweep government information and departments.",
+        "hi": "Lakshadweep की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://lakshadweep.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-madhya-pradesh",
+      "name": "Madhya Pradesh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Madhya Pradesh",
+      "official_owner": "Government of Madhya Pradesh",
+      "package_id": null,
+      "url": "https://mp.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Madhya Pradesh government information and departments.",
+        "hi": "Madhya Pradesh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mp.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-maharashtra",
+      "name": "Maharashtra Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Maharashtra",
+      "official_owner": "Government of Maharashtra",
+      "package_id": null,
+      "url": "https://maharashtra.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Maharashtra government information and departments.",
+        "hi": "Maharashtra की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://maharashtra.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-manipur",
+      "name": "Manipur Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Manipur",
+      "official_owner": "Government of Manipur",
+      "package_id": null,
+      "url": "https://manipur.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Manipur government information and departments.",
+        "hi": "Manipur की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://manipur.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-meghalaya",
+      "name": "Meghalaya Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Meghalaya",
+      "official_owner": "Government of Meghalaya",
+      "package_id": null,
+      "url": "https://meghalaya.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Meghalaya government information and departments.",
+        "hi": "Meghalaya की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://meghalaya.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-nagaland",
+      "name": "Nagaland Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Nagaland",
+      "official_owner": "Government of Nagaland",
+      "package_id": null,
+      "url": "https://nagaland.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Nagaland government information and departments.",
+        "hi": "Nagaland की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://nagaland.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-odisha",
+      "name": "Odisha Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Odisha",
+      "official_owner": "Government of Odisha",
+      "package_id": null,
+      "url": "https://odisha.gov.in/en/state-faqs",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Odisha government information and departments.",
+        "hi": "Odisha की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://odisha.gov.in/en/state-faqs",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-puducherry",
+      "name": "Puducherry Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Puducherry",
+      "official_owner": "Government of Puducherry",
+      "package_id": null,
+      "url": "https://py.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Puducherry government information and departments.",
+        "hi": "Puducherry की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://py.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-punjab",
+      "name": "Punjab Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Punjab",
+      "official_owner": "Government of Punjab",
+      "package_id": null,
+      "url": "https://punjab.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Punjab government information and departments.",
+        "hi": "Punjab की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://punjab.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-rajasthan",
+      "name": "Rajasthan Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Rajasthan",
+      "official_owner": "Government of Rajasthan",
+      "package_id": null,
+      "url": "https://rajasthan.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Rajasthan government information and departments.",
+        "hi": "Rajasthan की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://rajasthan.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-sikkim",
+      "name": "Sikkim Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Sikkim",
+      "official_owner": "Government of Sikkim",
+      "package_id": null,
+      "url": "https://sikkim.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Sikkim government information and departments.",
+        "hi": "Sikkim की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://sikkim.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-tamil-nadu",
+      "name": "Tamil Nadu Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Tamil Nadu",
+      "official_owner": "Government of Tamil Nadu",
+      "package_id": null,
+      "url": "https://www.tn.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Tamil Nadu government information and departments.",
+        "hi": "Tamil Nadu की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.tn.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-telangana",
+      "name": "Telangana Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Telangana",
+      "official_owner": "Government of Telangana",
+      "package_id": null,
+      "url": "https://telangana.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Telangana government information and departments.",
+        "hi": "Telangana की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://telangana.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-uttar-pradesh",
+      "name": "Uttar Pradesh Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Uttar Pradesh",
+      "official_owner": "Government of Uttar Pradesh",
+      "package_id": null,
+      "url": "https://up.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Uttar Pradesh government information and departments.",
+        "hi": "Uttar Pradesh की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://up.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-uttarakhand",
+      "name": "Uttarakhand Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "Uttarakhand",
+      "official_owner": "Government of Uttarakhand",
+      "package_id": null,
+      "url": "https://uk.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Uttarakhand government information and departments.",
+        "hi": "Uttarakhand की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://uk.gov.in/",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "state-west-bengal",
+      "name": "West Bengal Government Portal",
+      "type": "site",
+      "category": "state_services",
+      "state": "West Bengal",
+      "official_owner": "Government of West Bengal",
+      "package_id": null,
+      "url": "https://wb.gov.in/about-the-portal.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official West Bengal government information and departments.",
+        "hi": "West Bengal की आधिकारिक सरकारी जानकारी और विभाग खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://wb.gov.in/about-the-portal.aspx",
+      "verification_note": "Some state gateways are JavaScript-only or may block automated requests; web presence does not prove every transaction works."
+    },
+    {
+      "id": "tripura-edistrict",
+      "name": "Tripura e-District",
+      "type": "site",
+      "category": "state_services",
+      "state": "Tripura",
+      "official_owner": "Government of Tripura",
+      "package_id": null,
+      "url": "https://edistrict.tripura.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for and track Tripura certificates and citizen services.",
+        "hi": "त्रिपुरा में प्रमाणपत्र के लिए आवेदन करें और स्थिति देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://edistrict.tripura.gov.in/"
+    },
+    {
+      "id": "jk-eunnat",
+      "name": "Jammu & Kashmir e-UNNAT",
+      "type": "site",
+      "category": "state_services",
+      "state": "Jammu and Kashmir",
+      "official_owner": "Jammu and Kashmir Information Technology Department / NIC",
+      "package_id": null,
+      "url": "https://eunnat.jk.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find and apply for J&K online public services.",
+        "hi": "जम्मू-कश्मीर की ऑनलाइन जनसेवाएँ खोजें और आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://eunnat.jk.gov.in/"
+    },
+    {
+      "id": "appsc-home",
+      "name": "Andhra Pradesh PSC Recruitment",
+      "type": "site",
+      "category": "jobs",
+      "state": "Andhra Pradesh",
+      "official_owner": "Andhra Pradesh Public Service Commission",
+      "package_id": null,
+      "url": "https://portal-psc.ap.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read APPSC recruitment advertisements and exam updates.",
+        "hi": "आंध्र प्रदेश लोक सेवा आयोग की भर्तियाँ और परीक्षा सूचना देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://portal-psc.ap.gov.in/"
+    },
+    {
+      "id": "appsc-results",
+      "name": "Andhra Pradesh PSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "Andhra Pradesh",
+      "official_owner": "Andhra Pradesh Public Service Commission",
+      "package_id": null,
+      "url": "https://portal-psc.ap.gov.in/HomePages/Results_New",
+      "languages": [],
+      "why_helpful": {
+        "en": "See official Andhra Pradesh PSC examination results.",
+        "hi": "आंध्र प्रदेश लोक सेवा आयोग के आधिकारिक परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://portal-psc.ap.gov.in/HomePages/Results_New"
+    },
+    {
+      "id": "wbpsc-home",
+      "name": "West Bengal PSC Recruitment",
+      "type": "site",
+      "category": "jobs",
+      "state": "West Bengal",
+      "official_owner": "West Bengal Public Service Commission",
+      "package_id": null,
+      "url": "https://psc.wb.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read West Bengal PSC job notices.",
+        "hi": "पश्चिम बंगाल लोक सेवा आयोग की भर्ती सूचना पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://psc.wb.gov.in/"
+    },
+    {
+      "id": "wbpsc-results",
+      "name": "West Bengal PSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "West Bengal",
+      "official_owner": "West Bengal Public Service Commission",
+      "package_id": null,
+      "url": "https://psc.wb.gov.in/results.jsp",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read West Bengal PSC examination results.",
+        "hi": "पश्चिम बंगाल लोक सेवा आयोग के परीक्षा परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://psc.wb.gov.in/results.jsp"
+    },
+    {
+      "id": "ukpsc-home",
+      "name": "Uttarakhand PSC",
+      "type": "site",
+      "category": "jobs",
+      "state": "Uttarakhand",
+      "official_owner": "Uttarakhand Public Service Commission",
+      "package_id": null,
+      "url": "https://psc.uk.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check Uttarakhand PSC recruitment and exam notices.",
+        "hi": "उत्तराखंड लोक सेवा आयोग की भर्तियाँ और परीक्षा सूचना देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://psc.uk.gov.in/"
+    },
+    {
+      "id": "ukpsc-results",
+      "name": "Uttarakhand PSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "Uttarakhand",
+      "official_owner": "Uttarakhand Public Service Commission",
+      "package_id": null,
+      "url": "https://psc.uk.gov.in/candidate-corner/results",
+      "languages": [],
+      "why_helpful": {
+        "en": "Check Uttarakhand PSC declared examination results.",
+        "hi": "उत्तराखंड लोक सेवा आयोग के घोषित परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://psc.uk.gov.in/candidate-corner/results"
+    },
+    {
+      "id": "ukpsc-advertisements",
+      "name": "Uttarakhand PSC Recruitments",
+      "type": "site",
+      "category": "jobs",
+      "state": "Uttarakhand",
+      "official_owner": "Uttarakhand Public Service Commission",
+      "package_id": null,
+      "url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find direct recruitment notices and application links.",
+        "hi": "सीधी भर्ती की सूचनाएँ और आवेदन लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://psc.uk.gov.in/candidate-corner/recruitment"
+    },
+    {
+      "id": "ossc-home",
+      "name": "Odisha Staff Selection Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Odisha",
+      "official_owner": "Odisha Staff Selection Commission",
+      "package_id": null,
+      "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Odisha staff recruitment, notices and results.",
+        "hi": "ओडिशा कर्मचारी भर्ती सूचना और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
+    },
+    {
+      "id": "mzpsc-results",
+      "name": "Mizoram PSC Results 2026–27",
+      "type": "site",
+      "category": "results",
+      "state": "Mizoram",
+      "official_owner": "Mizoram Public Service Commission",
+      "package_id": null,
+      "url": "https://mpsc.mizoram.gov.in/page/result-2026-2027",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read the Mizoram PSC 2026–27 result notices.",
+        "hi": "मिजोरम लोक सेवा आयोग के 2026–27 परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://mpsc.mizoram.gov.in/page/result-2026-2027"
+    },
+    {
+      "id": "bpsc-results",
+      "name": "Bihar PSC Results",
+      "type": "site",
+      "category": "results",
+      "state": "Bihar",
+      "official_owner": "Bihar Public Service Commission",
+      "package_id": null,
+      "url": "https://bpsc.bihar.gov.in/notification-category/results/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read BPSC result announcements from the commission.",
+        "hi": "बिहार लोक सेवा आयोग के परिणामों की घोषणाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://bpsc.bihar.gov.in/notification-category/results/"
+    },
+    {
+      "id": "bpsc-marks",
+      "name": "Bihar PSC Marksheet",
+      "type": "site",
+      "category": "results",
+      "state": "Bihar",
+      "official_owner": "Bihar Public Service Commission",
+      "package_id": null,
+      "url": "https://bpsc.bihar.gov.in/marks-sheet/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access the BPSC examination marksheet lookup.",
+        "hi": "बीपीएससी परीक्षा की अंकतालिका खोजें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://bpsc.bihar.gov.in/marks-sheet/"
+    },
+    {
+      "id": "cbse-results",
+      "name": "CBSE Examination Results",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "Central Board of Secondary Education",
+      "package_id": null,
+      "url": "https://www.cbse.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find the CBSE results link on its official homepage.",
+        "hi": "सीबीएसई के आधिकारिक मुख्य पृष्ठ पर परिणाम लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-17",
+      "source_url": "https://www.cbse.gov.in/"
+    },
+    {
+      "id": "cbse-results-archive",
+      "name": "CBSE Result Archives",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "Central Board of Secondary Education",
+      "package_id": null,
+      "url": "https://results.cbse.nic.in/archive/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find CBSE result archives for previous examinations.",
+        "hi": "पुरानी सीबीएसई परीक्षाओं के परिणाम लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://results.cbse.nic.in/archive/"
+    },
+    {
+      "id": "tn-board-results",
+      "name": "Tamil Nadu Board Results",
+      "type": "site",
+      "category": "results",
+      "state": "Tamil Nadu",
+      "official_owner": "Tamil Nadu Directorate of Government Examinations",
+      "package_id": null,
+      "url": "https://tnresults.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Tamil Nadu SSLC and HSE results.",
+        "hi": "तमिलनाडु बोर्ड के एसएसएलसी और एचएसई परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://tnresults.nic.in/"
+    },
+    {
+      "id": "karnataka-board-results",
+      "name": "Karnataka School Examination Results",
+      "type": "site",
+      "category": "results",
+      "state": "Karnataka",
+      "official_owner": "Karnataka School Examination and Assessment Board / NIC",
+      "package_id": null,
+      "url": "https://karresults.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access official Karnataka SSLC and PUC exam results.",
+        "hi": "कर्नाटक एसएसएलसी और पीयूसी के परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://karresults.nic.in/"
+    },
+    {
+      "id": "hssc-jobs",
+      "name": "Haryana Staff Selection Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Haryana",
+      "official_owner": "Haryana Staff Selection Commission",
+      "package_id": null,
+      "url": "https://www.hssc.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See Haryana staff recruitment and examination notices.",
+        "hi": "हरियाणा कर्मचारी चयन आयोग की भर्तियाँ और सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.hssc.gov.in/"
+    },
+    {
+      "id": "hssc-results",
+      "name": "Haryana Staff Selection Results",
+      "type": "site",
+      "category": "results",
+      "state": "Haryana",
+      "official_owner": "Haryana Staff Selection Commission",
+      "package_id": null,
+      "url": "https://www.hssc.gov.in/result",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Haryana Staff Selection Commission result PDFs.",
+        "hi": "हरियाणा कर्मचारी चयन आयोग के परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.hssc.gov.in/result"
+    },
+    {
+      "id": "pseb-results",
+      "name": "Punjab School Education Board Results",
+      "type": "site",
+      "category": "results",
+      "state": "Punjab",
+      "official_owner": "Punjab School Education Board",
+      "package_id": null,
+      "url": "https://www.pseb.ac.in/results/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read official Punjab school board results.",
+        "hi": "पंजाब स्कूल बोर्ड के आधिकारिक परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.pseb.ac.in/results/"
+    },
+    {
+      "id": "pseb-examinations",
+      "name": "Punjab School Board Examination Notices",
+      "type": "site",
+      "category": "exams",
+      "state": "Punjab",
+      "official_owner": "Punjab School Education Board",
+      "package_id": null,
+      "url": "https://pseb.ac.in/examination-branch",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read Punjab board examination schedules and notices.",
+        "hi": "पंजाब बोर्ड परीक्षा की समय-सारणी और सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://pseb.ac.in/examination-branch"
+    },
+    {
+      "id": "gujarat-board-results",
+      "name": "Gujarat Board Results",
+      "type": "site",
+      "category": "results",
+      "state": "Gujarat",
+      "official_owner": "Gujarat Secondary and Higher Secondary Education Board",
+      "package_id": null,
+      "url": "https://result.gseb.org/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Gujarat SSC/HSC board result access.",
+        "hi": "गुजरात एसएससी और एचएससी बोर्ड परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://result.gseb.org/"
+    },
+    {
+      "id": "gujarat-board",
+      "name": "Gujarat Secondary Education Board",
+      "type": "site",
+      "category": "education",
+      "state": "Gujarat",
+      "official_owner": "Gujarat Secondary and Higher Secondary Education Board",
+      "package_id": null,
+      "url": "https://www.gseb.org/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read Gujarat board exam information and updates.",
+        "hi": "गुजरात बोर्ड परीक्षा की जानकारी और अपडेट देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://www.gseb.org/"
+    },
+    {
+      "id": "bpssc",
+      "name": "Bihar Police Subordinate Services Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Bihar",
+      "official_owner": "Bihar Police Subordinate Services Commission",
+      "package_id": null,
+      "url": "https://bpssc.bihar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See verified Bihar police recruitment notices and results.",
+        "hi": "बिहार पुलिस भर्ती की आधिकारिक सूचना और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://bpssc.bihar.gov.in/"
+    },
+    {
+      "id": "cbse-results-services",
+      "name": "CBSE Result e-Services",
+      "type": "site",
+      "category": "results",
+      "state": "central",
+      "official_owner": "Central Board of Secondary Education",
+      "package_id": null,
+      "url": "https://results.cbse.nic.in/e-services/",
+      "languages": [],
+      "why_helpful": {
+        "en": "See the CBSE result portal’s electronic services.",
+        "hi": "सीबीएसई परिणाम पोर्टल की इलेक्ट्रॉनिक सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-12",
+      "source_url": "https://results.cbse.nic.in/e-services/"
+    },
+    {
+      "id": "bihar-post-matric-scholarship",
+      "name": "Bihar Post Matric Scholarship",
+      "type": "site",
+      "category": "education",
+      "state": "Bihar",
+      "official_owner": "Education Department, Government of Bihar",
+      "package_id": null,
+      "url": "https://pmsonline.bihar.gov.in/pms/pms_online/Default.aspx",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Bihar post-matric scholarship applications and status.",
+        "hi": "बिहार पोस्ट मैट्रिक छात्रवृत्ति के आवेदन और स्थिति देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://pmsonline.bihar.gov.in/pms/pms_online/Default.aspx"
+    },
+    {
+      "id": "bihar-bhumi",
+      "name": "Bihar Bhumi Land Services",
+      "type": "site",
+      "category": "state_services",
+      "state": "Bihar",
+      "official_owner": "Department of Revenue and Land Reforms, Government of Bihar",
+      "package_id": null,
+      "url": "https://biharbhumi.bihar.gov.in/Biharbhumi/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access Bihar land records, mutation and land revenue services.",
+        "hi": "बिहार के भूमि रिकॉर्ड, दाखिल-खारिज और भू-लगान सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://biharbhumi.bihar.gov.in/Biharbhumi/"
+    },
+    {
+      "id": "bihar-rojgar-setu",
+      "name": "Bihar Rojgar Setu",
+      "type": "site",
+      "category": "jobs",
+      "state": "Bihar",
+      "official_owner": "Youth, Employment and Skill Development Department, Government of Bihar",
+      "package_id": null,
+      "url": "https://detjob.bihar.gov.in/en/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Explore Bihar job and training opportunities on the state portal.",
+        "hi": "राज्य पोर्टल पर बिहार के रोजगार और प्रशिक्षण अवसर देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://detjob.bihar.gov.in/en/"
+    },
+    {
+      "id": "bihar-agriculture-dbt",
+      "name": "Bihar Agriculture DBT",
+      "type": "site",
+      "category": "farming",
+      "state": "Bihar",
+      "official_owner": "Department of Agriculture, Government of Bihar",
+      "package_id": null,
+      "url": "https://dbtagriculture.bihar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Bihar farmer registration and agriculture scheme services.",
+        "hi": "बिहार किसान पंजीकरण और कृषि योजना सेवाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://dbtagriculture.bihar.gov.in/"
+    },
+    {
+      "id": "bihar-student-credit",
+      "name": "Bihar Student Credit and Youth Schemes",
+      "type": "site",
+      "category": "education",
+      "state": "Bihar",
+      "official_owner": "Education Department, Government of Bihar",
+      "package_id": null,
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Bihar student credit, youth training and assistance scheme information.",
+        "hi": "बिहार स्टूडेंट क्रेडिट, युवा प्रशिक्षण और सहायता योजनाओं की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/"
+    },
+    {
+      "id": "bihar-health-department",
+      "name": "Bihar Health Department",
+      "type": "site",
+      "category": "health",
+      "state": "Bihar",
+      "official_owner": "Health Department, Government of Bihar",
+      "package_id": null,
+      "url": "https://betastate.bihar.gov.in/health/default",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Bihar health department notices, services and schemes.",
+        "hi": "बिहार स्वास्थ्य विभाग की सूचनाएँ, सेवाएँ और योजनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://betastate.bihar.gov.in/health/default"
+    },
+    {
+      "id": "maharashtra-aaple-sarkar",
+      "name": "Aaple Sarkar",
+      "type": "site",
+      "category": "state_services",
+      "state": "Maharashtra",
+      "official_owner": "Government of Maharashtra",
+      "package_id": null,
+      "url": "https://aaplesarkar.mahaonline.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Apply for Maharashtra government certificates and citizen services.",
+        "hi": "महाराष्ट्र सरकार के प्रमाणपत्र और नागरिक सेवाओं के लिए आवेदन करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://sjsa.maharashtra.gov.in/en/service/aaple-sarkar/"
+    },
+    {
+      "id": "maharashtra-mahaswayam",
+      "name": "Mahaswayam",
+      "type": "site",
+      "category": "jobs",
+      "state": "Maharashtra",
+      "official_owner": "Government of Maharashtra",
+      "package_id": null,
+      "url": "https://www.mahaswayam.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Maharashtra employment exchange and skills-training services.",
+        "hi": "महाराष्ट्र में रोजगार पंजीकरण और कौशल प्रशिक्षण सेवाएं देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://www.mahaswayam.gov.in/"
+    },
+    {
+      "id": "maharashtra-mahadbt",
+      "name": "MahaDBT",
+      "type": "site",
+      "category": "education",
+      "state": "Maharashtra",
+      "official_owner": "Government of Maharashtra",
+      "package_id": null,
+      "url": "https://mahadbt.maharashtra.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Maharashtra scholarship and benefit scheme information.",
+        "hi": "महाराष्ट्र की छात्रवृत्ति और लाभ योजनाओं की जानकारी देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://mahadbt.maharashtra.gov.in/"
+    },
+    {
+      "id": "jharkhand-jharsewa",
+      "name": "JharSewa",
+      "type": "site",
+      "category": "state_services",
+      "state": "Jharkhand",
+      "official_owner": "Government of Jharkhand",
+      "package_id": null,
+      "url": "https://jharsewa.jharkhand.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Access Jharkhand certificates and citizen services.",
+        "hi": "झारखंड के प्रमाणपत्र और नागरिक सेवाएं प्राप्त करें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://jharsewa.jharkhand.gov.in/"
+    },
+    {
+      "id": "tripura-psc",
+      "name": "Tripura Public Service Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Tripura",
+      "official_owner": "Tripura Public Service Commission",
+      "package_id": null,
+      "url": "https://tpsc.tripura.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Tripura public service recruitment notices and examinations.",
+        "hi": "त्रिपुरा लोक सेवा भर्ती सूचनाएं और परीक्षाएं देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://tpsc.tripura.gov.in/"
+    },
+    {
+      "id": "meghalaya-psc",
+      "name": "Meghalaya Public Service Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Meghalaya",
+      "official_owner": "Meghalaya Public Service Commission",
+      "package_id": null,
+      "url": "https://mpsc.meghalaya.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Meghalaya public service recruitment notices and examinations.",
+        "hi": "मेघालय लोक सेवा भर्ती सूचनाएं और परीक्षाएं देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://mpsc.meghalaya.gov.in/"
+    },
+    {
+      "id": "sikkim-employment",
+      "name": "Sikkim Employment News",
+      "type": "site",
+      "category": "jobs",
+      "state": "Sikkim",
+      "official_owner": "Government of Sikkim",
+      "package_id": null,
+      "url": "https://www.sikkim.gov.in/media/employment-news",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read official employment notices from the Government of Sikkim.",
+        "hi": "सिक्किम सरकार की आधिकारिक रोजगार सूचनाएं पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://www.sikkim.gov.in/media/employment-news"
+    },
+    {
+      "id": "assam-psc",
+      "name": "Assam Public Service Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Assam",
+      "official_owner": "Assam Public Service Commission",
+      "package_id": null,
+      "url": "https://apsc.nic.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Assam public service recruitment notices and examinations.",
+        "hi": "असम लोक सेवा भर्ती सूचनाएं और परीक्षाएं देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://apsc.nic.in/"
+    },
+    {
+      "id": "manipur-ssc",
+      "name": "Manipur Staff Selection Commission",
+      "type": "site",
+      "category": "jobs",
+      "state": "Manipur",
+      "official_owner": "Manipur Staff Selection Commission",
+      "package_id": null,
+      "url": "https://manipurssc.mn.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Manipur staff selection recruitment notices and results.",
+        "hi": "मणिपुर कर्मचारी चयन आयोग की भर्ती सूचनाएं और परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://www.manipur.gov.in/wp-content/uploads/2026/01/MSSC-notification.pdf"
+    },
+    {
+      "id": "ladakh-notifications",
+      "name": "Ladakh Government Notifications",
+      "type": "site",
+      "category": "jobs",
+      "state": "Ladakh",
+      "official_owner": "Administration of the Union Territory of Ladakh",
+      "package_id": null,
+      "url": "https://ladakh.gov.in/document-category/notification/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read Ladakh administration notifications, including recruitment updates.",
+        "hi": "लद्दाख प्रशासन की भर्ती सहित आधिकारिक सूचनाएं पढ़ें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-15",
+      "source_url": "https://ladakh.gov.in/document-category/notification/"
+    },
+    {
+      "id": "chandigarh-recruitment",
+      "name": "Chandigarh Administration Recruitment",
+      "type": "site",
+      "category": "jobs",
+      "state": "Chandigarh",
+      "official_owner": "Chandigarh Administration",
+      "package_id": null,
+      "url": "https://chandigarh.gov.in/recruitment",
+      "languages": [],
+      "why_helpful": {
+        "en": "Read recruitment notices from Chandigarh Administration.",
+        "hi": "चंडीगढ़ प्रशासन की भर्ती सूचनाएं देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-16",
+      "source_url": "https://chandigarh.gov.in/recruitment"
+    },
+    {
+      "id": "himachal-psc",
+      "name": "HPPSC",
+      "type": "site",
+      "category": "jobs",
+      "state": "Himachal Pradesh",
+      "official_owner": "Himachal Pradesh Public Service Commission",
+      "package_id": null,
+      "url": "https://hppsc.hp.gov.in/Home",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find direct recruitment notices and application links.",
+        "hi": "सीधी भर्ती की सूचनाएँ और आवेदन लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-17",
+      "source_url": "https://hppsc.hp.gov.in/Home"
+    },
+    {
+      "id": "madhya-pradesh-psc",
+      "name": "MPPSC",
+      "type": "site",
+      "category": "jobs",
+      "state": "Madhya Pradesh",
+      "official_owner": "Madhya Pradesh Public Service Commission",
+      "package_id": null,
+      "url": "https://mppsc.mp.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find direct recruitment notices and application links.",
+        "hi": "सीधी भर्ती की सूचनाएँ और आवेदन लिंक देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-17",
+      "source_url": "https://mppsc.mp.gov.in/"
+    },
+    {
+      "id": "rajasthan-board-results-2026",
+      "name": "RBSE 2026 Results",
+      "type": "site",
+      "category": "results",
+      "state": "Rajasthan",
+      "official_owner": "Board of Secondary Education, Rajasthan",
+      "package_id": null,
+      "url": "https://rajeduboard.rajasthan.gov.in/RESULT2026/Result2026.htm",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find official Rajasthan board 2026 secondary and senior secondary results.",
+        "hi": "राजस्थान बोर्ड के 2026 माध्यमिक और वरिष्ठ माध्यमिक परिणाम देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-17",
+      "source_url": "https://rajeduboard.rajasthan.gov.in/RESULT2026/Result2026.htm"
+    },
+    {
+      "id": "jharkhand-entrance",
+      "name": "Jharkhand Entrance Exam Board",
+      "type": "site",
+      "category": "exams",
+      "state": "Jharkhand",
+      "official_owner": "Jharkhand Combined Entrance Competitive Examination Board",
+      "package_id": null,
+      "url": "https://jceceb.jharkhand.gov.in/",
+      "languages": [],
+      "why_helpful": {
+        "en": "Find Jharkhand entrance examination and counselling notices.",
+        "hi": "झारखंड प्रवेश परीक्षा और काउंसलिंग की सूचनाएँ देखें।"
+      },
+      "status": "live",
+      "replaced_by": null,
+      "last_verified": "2026-11-18",
+      "source_url": "https://jceceb.jharkhand.gov.in/"
+    }
+  ],
+  "review_queue": [
+    {
+      "name": "mAadhaar (legacy)",
+      "type": "app",
+      "state": "central",
+      "reason": "Exact current official Play package and replacement status not confirmed; newer Aadhaar app verified."
+    },
+    {
+      "name": "Jeevan Pramaan (Android Play package)",
+      "type": "app",
+      "state": "central",
+      "reason": "Official portal confirms app exists but its exact Play package was not validated."
+    },
+    {
+      "name": "MyFASTag (NHAI)",
+      "type": "app",
+      "state": "central",
+      "reason": "IHMCL confirms an app but exact live official package ID not established."
+    },
+    {
+      "name": "e-NAM Android app",
+      "type": "app",
+      "state": "central",
+      "reason": "Official department documentation says package in.gov.enam; a live matching Play listing was not verified."
+    },
+    {
+      "name": "National Scholarship Portal OTR app",
+      "type": "app",
+      "state": "central",
+      "reason": "NSP official portal references the app but exact live package ID is unverified."
+    },
+    {
+      "name": "CoWIN standalone Android app",
+      "type": "app",
+      "state": "central",
+      "reason": "CoWIN FAQ warns there is no authorised standalone registration app; use official website."
+    },
+    {
+      "name": "AadhaarFaceRD",
+      "type": "app",
+      "state": "central",
+      "reason": "Official dependency but headless support service; not an independently useful citizen-facing app."
+    },
+    {
+      "name": "GSRTC Live Tracking (private vendor)",
+      "type": "app",
+      "state": "Gujarat",
+      "reason": "Google Play publisher is a private vendor; formal government ownership/authorisation not independently verified."
+    },
+    {
+      "name": "BusIndia",
+      "type": "app",
+      "state": "central",
+      "reason": "Official product of a private bus-booking company, not an official government-owned app."
+    },
+    {
+      "name": "Hyderabad Metro Guide",
+      "type": "app",
+      "state": "Telangana",
+      "reason": "Play Store explicitly says unaffiliated with Hyderabad Metro government bodies."
+    },
+    {
+      "name": "eOffice government internal app",
+      "type": "app",
+      "state": "central",
+      "reason": "Not a citizen-facing public service; excluded intentionally."
+    },
+    {
+      "name": "Poshan Tracker field-worker app",
+      "type": "app",
+      "state": "central",
+      "reason": "For authorised Anganwadi/government workers rather than ordinary citizens."
+    },
+    {
+      "name": "UPSRTC MIS field-worker app",
+      "type": "app",
+      "state": "Uttar Pradesh",
+      "reason": "Internal staff information system, not a citizen app."
+    },
+    {
+      "name": "Andaman and Nicobar Islands official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Andaman and Nicobar Islands",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Andaman and Nicobar Islands official state result portal",
+      "type": "site",
+      "state": "Andaman and Nicobar Islands",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Arunachal Pradesh official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Arunachal Pradesh",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Arunachal Pradesh official state result portal",
+      "type": "site",
+      "state": "Arunachal Pradesh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Assam official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Assam",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Assam official state result portal",
+      "type": "site",
+      "state": "Assam",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Chandigarh official state result portal",
+      "type": "site",
+      "state": "Chandigarh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Chhattisgarh official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Chhattisgarh",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Chhattisgarh official state result portal",
+      "type": "site",
+      "state": "Chhattisgarh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu official state result portal",
+      "type": "site",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Delhi official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Delhi",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Delhi official state result portal",
+      "type": "site",
+      "state": "Delhi",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Goa official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Goa",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Goa official state result portal",
+      "type": "site",
+      "state": "Goa",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Gujarat official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Gujarat",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Himachal Pradesh official state result portal",
+      "type": "site",
+      "state": "Himachal Pradesh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Jammu and Kashmir official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Jammu and Kashmir",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Jammu and Kashmir official state result portal",
+      "type": "site",
+      "state": "Jammu and Kashmir",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Jharkhand official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Jharkhand",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Jharkhand official state result portal",
+      "type": "site",
+      "state": "Jharkhand",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Karnataka official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Karnataka",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Kerala official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Kerala",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Ladakh official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Ladakh",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Ladakh official state result portal",
+      "type": "site",
+      "state": "Ladakh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Lakshadweep official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Lakshadweep",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Lakshadweep official state result portal",
+      "type": "site",
+      "state": "Lakshadweep",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Madhya Pradesh official state result portal",
+      "type": "site",
+      "state": "Madhya Pradesh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Maharashtra official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Maharashtra",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Maharashtra official state result portal",
+      "type": "site",
+      "state": "Maharashtra",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Manipur official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Manipur",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Manipur official state result portal",
+      "type": "site",
+      "state": "Manipur",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Meghalaya official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Meghalaya",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Meghalaya official state result portal",
+      "type": "site",
+      "state": "Meghalaya",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Mizoram primary citizen-service portal",
+      "type": "site",
+      "state": "Mizoram",
+      "reason": "No current authoritative URL and reachable official service page verified."
+    },
+    {
+      "name": "Nagaland official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Nagaland",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Nagaland official state result portal",
+      "type": "site",
+      "state": "Nagaland",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Odisha official state result portal",
+      "type": "site",
+      "state": "Odisha",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Puducherry official state result portal",
+      "type": "site",
+      "state": "Puducherry",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Punjab official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Punjab",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Sikkim official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Sikkim",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Sikkim official state result portal",
+      "type": "site",
+      "state": "Sikkim",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Telangana official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Telangana",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Telangana official state result portal",
+      "type": "site",
+      "state": "Telangana",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Tripura official state recruitment / PSC portal",
+      "type": "site",
+      "state": "Tripura",
+      "reason": "Exact current vacancy/PSC landing page not verified; use NCS government vacancies in the meantime."
+    },
+    {
+      "name": "Tripura official state result portal",
+      "type": "site",
+      "state": "Tripura",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "Uttar Pradesh official state result portal",
+      "type": "site",
+      "state": "Uttar Pradesh",
+      "reason": "No current official board/PSC result page verified for this state/UT."
+    },
+    {
+      "name": "UGC-NET live 2026 notification/result deep link",
+      "type": "site",
+      "state": "central",
+      "reason": "Deep link not verified in this research pass."
+    },
+    {
+      "name": "NEET-PG live 2026 result portal",
+      "type": "site",
+      "state": "central",
+      "reason": "Exact National Board of Examinations result page not verified."
+    },
+    {
+      "name": "MUDRA direct loan application portal",
+      "type": "site",
+      "state": "central",
+      "reason": "Official loan application destination not confirmed; avoid impostor portals."
+    },
+    {
+      "name": "JanSamarth government credit portal",
+      "type": "site",
+      "state": "central",
+      "reason": "Current official operational status and owner not cross-checked."
+    },
+    {
+      "name": "Digi Yatra participating airports list",
+      "type": "site",
+      "state": "central",
+      "reason": "Current official participating-airport landing page not checked."
+    },
+    {
+      "name": "State PDS/ration-card portals (other states)",
+      "type": "site",
+      "state": "central",
+      "reason": "State-specific department endpoints not individually verified; do not infer from ONORC scheme existence."
+    },
+    {
+      "name": "State board/university result portals (other states)",
+      "type": "site",
+      "state": "central",
+      "reason": "Institution-by-institution official result link checks remain incomplete."
+    },
+    {
+      "name": "Additional state buses and metro apps",
+      "type": "app",
+      "state": "central",
+      "reason": "Unverified developers/package IDs omitted rather than invented."
+    }
+  ],
+  "state_coverage": {
+    "Andaman and Nicobar Islands": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Andhra Pradesh": {
+      "main_service": true,
+      "jobs": true,
+      "results": true
+    },
+    "Arunachal Pradesh": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Assam": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Bihar": {
+      "main_service": true,
+      "jobs": true,
+      "results": true
+    },
+    "Chandigarh": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Chhattisgarh": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Dadra and Nagar Haveli and Daman and Diu": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Delhi": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Goa": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Gujarat": {
+      "main_service": true,
+      "jobs": false,
+      "results": true
+    },
+    "Haryana": {
+      "main_service": true,
+      "jobs": true,
+      "results": true
+    },
+    "Himachal Pradesh": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Jammu and Kashmir": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Jharkhand": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Karnataka": {
+      "main_service": true,
+      "jobs": false,
+      "results": true
+    },
+    "Kerala": {
+      "main_service": true,
+      "jobs": false,
+      "results": true
+    },
+    "Ladakh": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Lakshadweep": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Madhya Pradesh": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Maharashtra": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Manipur": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Meghalaya": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Mizoram": {
+      "main_service": false,
+      "jobs": true,
+      "results": true
+    },
+    "Nagaland": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Odisha": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Puducherry": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Punjab": {
+      "main_service": true,
+      "jobs": false,
+      "results": true
+    },
+    "Rajasthan": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Sikkim": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Tamil Nadu": {
+      "main_service": true,
+      "jobs": true,
+      "results": true
+    },
+    "Telangana": {
+      "main_service": true,
+      "jobs": false,
+      "results": false
+    },
+    "Tripura": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Uttar Pradesh": {
+      "main_service": true,
+      "jobs": true,
+      "results": false
+    },
+    "Uttarakhand": {
+      "main_service": true,
+      "jobs": true,
+      "results": true
+    },
+    "West Bengal": {
+      "main_service": true,
+      "jobs": true,
+      "results": true
+    }
+  },
+  "stats": {
+    "apps_live": 48,
+    "apps_merged": 3,
+    "sites_live": 165,
+    "sites_merged": 1,
+    "review_queue": 71,
+    "state_and_ut_count": 36,
+    "states_with_primary_service": 35,
+    "states_with_jobs": 19,
+    "states_with_results": 11
+  }
+}

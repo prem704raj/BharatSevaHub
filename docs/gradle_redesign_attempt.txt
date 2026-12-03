@@ -1,0 +1,5 @@
+Downloading verified Gradle 8.9 from services.gradle.org ?
+Cannot launch Gradle: services.gradle.org
+Requires internet for the first Gradle 8.9 download and Android SDK 35 for building.
+
+EXIT_CODE=1
